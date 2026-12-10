@@ -135,18 +135,89 @@ knitr::opts_hooks$set(cache = function(options) {
 })
 
 
-v2_fit <- function(expr) {
+# v2_fit <- function(expr) {
+#   call <- substitute(expr)
+#   env <- parent.frame()
+#   data <- eval(call$data, envir = env)
+#   key <- digest::digest(list(call = paste(deparse(call), collapse = "\n"),
+#                             data = data, signature = v2_signature))
+#   path <- file.path(v2_dir, "models", paste0(as.character(call[[1]]), "-", key, ".rds"))
+#   if (file.exists(path)) return(readRDS(path))
+#   fit <- eval(call, envir = env)
+#   tmp <- tempfile(tmpdir = dirname(path))
+#   saveRDS(fit, tmp)
+#   if (!file.rename(tmp, path)) stop("Could not save model cache: ", path)
+#   fit
+# }
+
+v2_fit <- function(expr, depends_on = NULL) {
+
   call <- substitute(expr)
   env <- parent.frame()
-  data <- eval(call$data, envir = env)
-  key <- digest::digest(list(call = paste(deparse(call), collapse = "\n"),
-                            data = data, signature = v2_signature))
-  path <- file.path(v2_dir, "models", paste0(as.character(call[[1]]), "-", key, ".rds"))
-  if (file.exists(path)) return(readRDS(path))
+  fun <- as.character(call[[1]])
+
+  # Identify additional dependencies
+  dependencies <- list(extra = depends_on)
+  args <- call
+
+  if (fun == "cfa") {
+
+    args <- match.call(
+      definition = lavaan::cfa,
+      call = call
+    )
+
+    dependencies$model <- eval(
+      args$model, envir = env
+    )
+
+  } else if (fun == "update") {
+
+    args <- match.call(
+      definition = stats::update,
+      call = call
+    )
+
+    dependencies$original_fit <- eval(
+      args$object, envir = env
+    )
+  }
+
+  # Extract data, if explicitly provided
+  data <- if (!is.null(args$data)) {
+    eval(args$data, envir = env)
+  } else {
+    NULL
+  }
+
+  # Generate cache key
+  key <- digest::digest(list(
+    call = paste(deparse(call), collapse = "\n"),
+    data = data,
+    dependencies = dependencies,
+    signature = v2_signature
+  ))
+
+  path <- file.path(
+    v2_dir, "models",
+    paste0(fun, "-", key, ".rds")
+  )
+
+  # Load cached model if available
+  if (file.exists(path)) {
+    return(readRDS(path))
+  }
+
+  # Otherwise fit and cache the model
   fit <- eval(call, envir = env)
+
   tmp <- tempfile(tmpdir = dirname(path))
   saveRDS(fit, tmp)
-  if (!file.rename(tmp, path)) stop("Could not save model cache: ", path)
+
+  if (!file.rename(tmp, path)) {
+    stop("Could not save model cache: ", path)
+  }
+
   fit
 }
 
@@ -2850,15 +2921,8 @@ IH_model <- '
   IH =~ IH_1 + IH_2 + IH_3 + IH_4 + IH_5 +
         IH_6 + IH_7 + IH_8 + IH_9
 
-  POS =~ IH_1 + IH_2 + IH_3 + IH_4 + IH_5 + IH_7
-  NEG =~ IH_6 + IH_8 + IH_9
-
-  IH ~~ 0*POS
-  IH ~~ 0*NEG
-
-  POS ~~ NEG
-  POS ~~ 1*POS
-  NEG ~~ 1*NEG'
+  IH_6 ~~ IH_8 + IH_9
+  IH_8 ~~ IH_9'
 
 country_N <- table(d$Country)
 countries_MI <- names(country_N[country_N >= 100])
@@ -2874,34 +2938,22 @@ fit_IH_config <- v2_fit(cfa(
   missing = "listwise"
 ))
 
-POS_items <- c("IH_1", "IH_2", "IH_3", "IH_4", "IH_5", "IH_7")
-NEG_items <- c("IH_6", "IH_8", "IH_9")
+# POS_items <- c("IH_1", "IH_2", "IH_3", "IH_4", "IH_5", "IH_7")
+# NEG_items <- c("IH_6", "IH_8", "IH_9")
 
-method_loadings <- c(
-  paste0("POS=~", POS_items),
-  paste0("NEG=~", NEG_items))
+# method_loadings <- c(
+#   paste0("POS=~", POS_items),
+#   paste0("NEG=~", NEG_items))
 
-fit_IH_metric <- v2_fit(cfa(
-  IH_model,
-  data = d_IH_MI,
-  group = "Country",
-  estimator = "MLR",
-  std.lv = TRUE,
-  missing = "listwise",
-  group.equal = "loadings",
-  group.partial = method_loadings # Do NOT constrain wording-factor loadings (see note above)
-))
+# method_loadings <- paste0("NEG=~", NEG_items)
 
-fit_IH_scalar <- v2_fit(cfa(
-  IH_model,
-  data = d_IH_MI,
-  group = "Country",
-  estimator = "MLR",
-  std.lv = TRUE,
-  missing =  "listwise",
-  group.equal = c("loadings", "intercepts"),
-  group.partial = method_loadings
-))
+fit_IH_metric <- v2_fit(update(
+  fit_IH_config,
+  group.equal = "loadings"))
+
+fit_IH_scalar <- v2_fit(update(
+  fit_IH_config,
+  group.equal = c("loadings", "intercepts")))
 
 get_MI_fit <- function(fit) {
   fitMeasures(
@@ -3610,12 +3662,10 @@ These models estimate differences in outcomes between Community and Student samp
 #| echo: FALSE
 #| fig-width: 8
 #| fig-height: 4
-#| fig-cap: "Participants’ estimated number of correct answers plotted against their actual number correct in the intuitive and reflective phases. The dashed diagonal marks perfect calibration; points above it indicate overestimation and points below it indicate underestimation. The display excludes trials on which participants reported using external resources."
+#| fig-cap: "Participants’ estimated number of correct answers plotted against their actual number correct in the intuitive and reflective phases. The dashed diagonal marks perfect calibration; points above it indicate overestimation and points below it indicate underestimation."
 #| label: fig-calibration
 
 tab_correct <- d_all %>%
-  filter(# familiarity=="No",
-         ext_resources_use=="No") %>%
   group_by(participant) %>%
   summarise(accuracy_intuitive = sum(accuracy_intuitive, na.rm=T),
             accuracy_reflective = sum(accuracy_reflective, na.rm=T))
@@ -3657,7 +3707,6 @@ library(mgcv)
 
 
 tab_calib <- d_all %>%
-  filter(ext_resources_use == "No") %>%
   group_by(participant) %>%
   summarise(
     Country = first(Country),
