@@ -85,8 +85,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#individual-differences-and-corrective-behaviour-preregistered-exploratory-analyses" id="toc-individual-differences-and-corrective-behaviour-preregistered-exploratory-analyses" class="nav-link" data-scroll-target="#individual-differences-and-corrective-behaviour-preregistered-exploratory-analyses"><span class="header-section-number">1.7.3</span> Individual differences and corrective behaviour (preregistered exploratory analyses)</a></li>
   <li><a href="#individual-differences-and-corrective-behaviour-within-country-centring" id="toc-individual-differences-and-corrective-behaviour-within-country-centring" class="nav-link" data-scroll-target="#individual-differences-and-corrective-behaviour-within-country-centring"><span class="header-section-number">1.7.4</span> Individual differences and corrective behaviour (within-country centring)</a></li>
   <li><a href="#community-and-student-sample-differences" id="toc-community-and-student-sample-differences" class="nav-link" data-scroll-target="#community-and-student-sample-differences"><span class="header-section-number">1.7.5</span> Community and Student Sample Differences</a></li>
-  <li><a href="#confidence-calibration-and-intellectual-humility" id="toc-confidence-calibration-and-intellectual-humility" class="nav-link" data-scroll-target="#confidence-calibration-and-intellectual-humility"><span class="header-section-number">1.7.6</span> Confidence Calibration and Intellectual Humility</a></li>
-  <li><a href="#confidence-resolution-and-intellectual-humility" id="toc-confidence-resolution-and-intellectual-humility" class="nav-link" data-scroll-target="#confidence-resolution-and-intellectual-humility"><span class="header-section-number">1.7.7</span> Confidence Resolution and Intellectual Humility</a></li>
+  <li><a href="#exploratory-h1-analyses-with-the-alternative-denominator" id="toc-exploratory-h1-analyses-with-the-alternative-denominator" class="nav-link" data-scroll-target="#exploratory-h1-analyses-with-the-alternative-denominator"><span class="header-section-number">1.7.6</span> Exploratory H1 analyses with the alternative denominator</a></li>
+  <li><a href="#confidence-calibration-and-intellectual-humility" id="toc-confidence-calibration-and-intellectual-humility" class="nav-link" data-scroll-target="#confidence-calibration-and-intellectual-humility"><span class="header-section-number">1.7.7</span> Confidence Calibration and Intellectual Humility</a></li>
+  <li><a href="#confidence-resolution-and-intellectual-humility" id="toc-confidence-resolution-and-intellectual-humility" class="nav-link" data-scroll-target="#confidence-resolution-and-intellectual-humility"><span class="header-section-number">1.7.8</span> Confidence Resolution and Intellectual Humility</a></li>
   </ul></li>
   </ul></li>
   <li><a href="#reproducibility-information" id="toc-reproducibility-information" class="nav-link" data-scroll-target="#reproducibility-information">Reproducibility information</a></li>
@@ -8115,9 +8116,104 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 <section id="scales-reliability-and-measurement-invariance" class="level3" data-number="1.7.2">
 <h3 data-number="1.7.2" class="anchored" data-anchor-id="scales-reliability-and-measurement-invariance"><span class="header-section-number">1.7.2</span> Scales reliability and measurement invariance</h3>
 <p>All three measurement-invariance analyses are refitted on the sample surviving the preregistered exclusions and saved as fitted models in <code>results_cache/models/</code>. IH and AOT include countries with at least 100 participants; IC uses the 200-participant threshold. The alpha tables describe internal consistency, while the multi-group CFAs test whether the selected measurement parameters are comparable across countries.</p>
-<section id="intellectual-humility" class="level4" data-number="1.7.2.1">
-<h4 data-number="1.7.2.1" class="anchored" data-anchor-id="intellectual-humility"><span class="header-section-number">1.7.2.1</span> Intellectual humility</h4>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;066891ff1b20b85c3c6eca696462d3ec&quot;]">
+<section id="pooled-reliability-and-country-medians" class="level4" data-number="1.7.2.1">
+<h4 data-number="1.7.2.1" class="anchored" data-anchor-id="pooled-reliability-and-country-medians"><span class="header-section-number">1.7.2.1</span> Pooled reliability and country medians</h4>
+<p>The table reports raw Cronbach’s alpha using the existing item scoring, with participants who answered every item of the relevant scale. The pooled 95% confidence intervals use Feldt’s method. Each country with an estimable alpha contributes equally to the median, including countries below the sample-size thresholds used for measurement invariance. Country estimates from small samples can be unstable.</p>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;525e5239b16a718184d34e19c0267117&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Pooled reliability and median country-level Cronbach’s alpha.</caption>
+<colgroup>
+<col style="width: 30%">
+<col style="width: 7%">
+<col style="width: 11%">
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Scale</th>
+<th style="text-align: right;">Pooled N</th>
+<th style="text-align: left;">Pooled alpha</th>
+<th style="text-align: left;">95% CI</th>
+<th style="text-align: left;">Median country alpha</th>
+<th style="text-align: right;">Countries in median</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Intellectual humility</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.660</td>
+<td style="text-align: left;">[0.652, 0.668]</td>
+<td style="text-align: left;">0.655</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Actively open-minded thinking</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.726</td>
+<td style="text-align: left;">[0.720, 0.733]</td>
+<td style="text-align: left;">0.670</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Horizontal individualism</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.634</td>
+<td style="text-align: left;">[0.625, 0.644]</td>
+<td style="text-align: left;">0.642</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vertical individualism</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.660</td>
+<td style="text-align: left;">[0.651, 0.669]</td>
+<td style="text-align: left;">0.627</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Horizontal collectivism</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.667</td>
+<td style="text-align: left;">[0.658, 0.676]</td>
+<td style="text-align: left;">0.672</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vertical collectivism</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.687</td>
+<td style="text-align: left;">[0.679, 0.695]</td>
+<td style="text-align: left;">0.678</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Generic Conspiracist Beliefs Scale</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.776</td>
+<td style="text-align: left;">[0.770, 0.782]</td>
+<td style="text-align: left;">0.752</td>
+<td style="text-align: right;">53</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Centrality of Religiosity Scale</td>
+<td style="text-align: right;">14999</td>
+<td style="text-align: left;">0.871</td>
+<td style="text-align: left;">[0.868, 0.874]</td>
+<td style="text-align: left;">0.815</td>
+<td style="text-align: right;">53</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="intellectual-humility" class="level4" data-number="1.7.2.2">
+<h4 data-number="1.7.2.2" class="anchored" data-anchor-id="intellectual-humility"><span class="header-section-number">1.7.2.2</span> Intellectual humility</h4>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;3937391f635db09403e33a3ce5050adb&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Internal consistency of the Intellectual Humility scale by country (only countries with N&gt;100 shown).</caption>
@@ -8329,7 +8425,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 </div>
 <p>Country-level IH alpha values in the displayed sample range from 0.52 to 0.84; alpha is a descriptive internal-consistency index, not evidence of measurement invariance.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;ef65a6d56abf3d48fe755d596923f46a&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;23e481e769eaa56669eaac0f583542d5&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Measurement invariance analysis for the Intellectual Humility scale</caption>
@@ -8423,10 +8519,10 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 <p>The IH CFA separates substantive IH from positive- and negative-wording method factors. Method-factor loadings remain free between countries; their variances are fixed to one to identify their scale. The identified configural model has robust CFI 0.913. Metric and scalar ΔCFI are -0.018 and -0.176, respectively. Use the full fit table and diagnostics alongside the descriptive .01 ΔCFI reference when judging cross-country comparability.</p>
 </section>
-<section id="actively-open-minded-thinking-scale" class="level4" data-number="1.7.2.2">
-<h4 data-number="1.7.2.2" class="anchored" data-anchor-id="actively-open-minded-thinking-scale"><span class="header-section-number">1.7.2.2</span> Actively open-minded thinking scale</h4>
+<section id="actively-open-minded-thinking-scale" class="level4" data-number="1.7.2.3">
+<h4 data-number="1.7.2.3" class="anchored" data-anchor-id="actively-open-minded-thinking-scale"><span class="header-section-number">1.7.2.3</span> Actively open-minded thinking scale</h4>
 <p>The table below uses the 13 AOT items after the reverse scoring already applied during data preparation. Raw Cronbach’s alpha is calculated using pairwise-complete item data, matching the IH reliability analysis; no automatic item reversal is applied. Countries with at least 100 participants are shown. Complete-item counts indicate how many participants answered every AOT item.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;6d778a0e023ab03c619dfadbf9a2ba5b&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;56c78cde4314135736b946821cfa1e1f&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Internal consistency of the Actively Open-Minded Thinking scale by country (N ≥ 100).</caption>
@@ -8678,7 +8774,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 </div>
 <p>Among countries shown, AOT alpha ranges from 0.47 to 0.85. These pooled item-consistency estimates do not test whether item loadings or intercepts are comparable across countries.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;0f27ed4a3261c2f58b94b0fdcdcd4cd4&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;af607fd364027e8b65db6265f882eb48&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Measurement invariance analysis for the Actively Open-Minded Thinking scale</caption>
@@ -8772,10 +8868,454 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 <p>The AOT model separates substantive AOT from the negative-wording factor. The method factor’s variance is fixed to one in every country to identify its scale while its loadings remain free. Robust CFI is 0.923 configural; metric and scalar ΔCFI are -0.032 and -0.136. The accompanying diagnostics show whether the fits are admissible before interpreting the change indices.</p>
 </section>
-<section id="individualistic-and-collectivistic-cultural-tendencies-scale" class="level4" data-number="1.7.2.3">
-<h4 data-number="1.7.2.3" class="anchored" data-anchor-id="individualistic-and-collectivistic-cultural-tendencies-scale"><span class="header-section-number">1.7.2.3</span> Individualistic and collectivistic cultural tendencies scale</h4>
+<section id="individualistic-and-collectivistic-cultural-tendencies-scale" class="level4" data-number="1.7.2.4">
+<h4 data-number="1.7.2.4" class="anchored" data-anchor-id="individualistic-and-collectivistic-cultural-tendencies-scale"><span class="header-section-number">1.7.2.4</span> Individualistic and collectivistic cultural tendencies scale</h4>
 <p>The 16 items are specified as four correlated factors: horizontal and vertical individualism, and horizontal and vertical collectivism. The analysis retains the 200-participant country threshold because earlier fits with smaller country samples produced inadmissible solutions; the diagnostics below evaluate the refitted models on the current preregistered exclusion sample.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;6363bc4986c7fd781dc16f398aecee5b&quot;]">
+<p>The country-level table gives raw alpha for horizontal individualism (HI), vertical individualism (VI), horizontal collectivism (HC), and vertical collectivism (VC). N is the number of participants in the country after the preregistered exclusions. An em dash indicates insufficient complete responses or zero variance in the subscale total.</p>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;d400f7724b114d71bee65976e29347a5&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Cronbach’s alpha for the four Individualism–Collectivism subscales by country.</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">N</th>
+<th style="text-align: right;">HI</th>
+<th style="text-align: right;">VI</th>
+<th style="text-align: right;">HC</th>
+<th style="text-align: right;">VC</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">United States</td>
+<td style="text-align: right;">1659</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Turkey</td>
+<td style="text-align: right;">1438</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.57</td>
+<td style="text-align: right;">0.64</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Spain</td>
+<td style="text-align: right;">1434</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Italy</td>
+<td style="text-align: right;">881</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">United Kingdom</td>
+<td style="text-align: right;">837</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.61</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Poland</td>
+<td style="text-align: right;">446</td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.74</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Philippines</td>
+<td style="text-align: right;">408</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.57</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Australia</td>
+<td style="text-align: right;">407</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Colombia</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.62</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Germany</td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bulgaria</td>
+<td style="text-align: right;">346</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.62</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Malaysia</td>
+<td style="text-align: right;">344</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.74</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Austria</td>
+<td style="text-align: right;">282</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Canada</td>
+<td style="text-align: right;">277</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Netherlands</td>
+<td style="text-align: right;">276</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.68</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Greece</td>
+<td style="text-align: right;">271</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">264</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.74</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pakistan</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.49</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.72</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Slovakia</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.65</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hungary</td>
+<td style="text-align: right;">226</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.61</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Portugal</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.75</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Serbia</td>
+<td style="text-align: right;">212</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Chile</td>
+<td style="text-align: right;">197</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">0.46</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">North Macedonia</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.66</td>
+<td style="text-align: right;">0.70</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Russia</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.70</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Egypt</td>
+<td style="text-align: right;">181</td>
+<td style="text-align: right;">0.43</td>
+<td style="text-align: right;">0.44</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.78</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Singapore</td>
+<td style="text-align: right;">176</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">0.75</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">France</td>
+<td style="text-align: right;">161</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kuwait</td>
+<td style="text-align: right;">161</td>
+<td style="text-align: right;">0.49</td>
+<td style="text-align: right;">0.39</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.76</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Czech Republic</td>
+<td style="text-align: right;">158</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.61</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sierra Leone</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: right;">0.65</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.59</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kenya</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">0.59</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.69</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nigeria</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.37</td>
+<td style="text-align: right;">0.51</td>
+<td style="text-align: right;">0.59</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">0.76</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">South Africa</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.64</td>
+<td style="text-align: right;">0.67</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Mexico</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;">0.48</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ghana</td>
+<td style="text-align: right;">106</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.55</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.79</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cameroon</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.59</td>
+<td style="text-align: right;">0.85</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">New Zealand</td>
+<td style="text-align: right;">104</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.71</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ethiopia</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.48</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Vietnam</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">0.68</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.74</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Indonesia</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">0.60</td>
+<td style="text-align: right;">0.66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Morocco</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">0.35</td>
+<td style="text-align: right;">0.62</td>
+<td style="text-align: right;">0.51</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Switzerland</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.63</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">0.73</td>
+<td style="text-align: right;">0.78</td>
+<td style="text-align: right;">0.68</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Belgium</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.73</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bangladesh</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">0.34</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">0.55</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Norway</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">0.58</td>
+<td style="text-align: right;">0.61</td>
+<td style="text-align: right;">0.72</td>
+<td style="text-align: right;">0.65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Zimbabwe</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">0.63</td>
+<td style="text-align: right;">0.47</td>
+<td style="text-align: right;">0.42</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hong Kong</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">0.74</td>
+<td style="text-align: right;">0.80</td>
+<td style="text-align: right;">0.62</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oman</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">0.52</td>
+<td style="text-align: right;">0.54</td>
+<td style="text-align: right;">0.71</td>
+<td style="text-align: right;">0.52</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Albania</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0.41</td>
+<td style="text-align: right;">-0.00</td>
+<td style="text-align: right;">0.53</td>
+<td style="text-align: right;">0.18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ecuador</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.59</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">0.37</td>
+<td style="text-align: right;">-18.67</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;4622ca88b18b7f2de13715af0e15b03c&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Measurement invariance analysis for the Individualism–Collectivism scale</caption>
@@ -8873,7 +9413,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </section>
 <section id="individual-differences-and-corrective-behaviour-preregistered-exploratory-analyses" class="level3" data-number="1.7.3">
 <h3 data-number="1.7.3" class="anchored" data-anchor-id="individual-differences-and-corrective-behaviour-preregistered-exploratory-analyses"><span class="header-section-number">1.7.3</span> Individual differences and corrective behaviour (preregistered exploratory analyses)</h3>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;0efc1cc517e7f2fc9bf49c20f2d40337&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;7ea6f5b1a9e3f24bd617516aa73fb639&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Correlations between individual-difference measures</caption>
@@ -8948,7 +9488,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 </div>
 <p>The correlation table gives the pairwise-complete Pearson associations among the individual-difference measures. It is descriptive and does not adjust for country or test whether any measure predicts correction.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;8a8e059e328bc5473cd215d379990acd&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;5021603c284346697f45c60895329ada&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Model for H1, including all individual differences measures as predictors.</caption>
@@ -8975,259 +9515,97 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">(Intercept)</td>
-<td style="text-align: right;">0.275</td>
+<td style="text-align: right;">0.272</td>
 <td style="text-align: right;">0.202</td>
-<td style="text-align: center;">[-0.122, 0.671]</td>
-<td style="text-align: right;">1.316</td>
-<td style="text-align: center;">[0.886, 1.957]</td>
-<td style="text-align: right;">.174</td>
+<td style="text-align: center;">[-0.124, 0.669]</td>
+<td style="text-align: right;">1.313</td>
+<td style="text-align: center;">[0.883, 1.952]</td>
+<td style="text-align: right;">.178</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">feedback</td>
-<td style="text-align: right;">0.339</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[0.246, 0.433]</td>
-<td style="text-align: right;">1.404</td>
-<td style="text-align: center;">[1.278, 1.542]</td>
+<td style="text-align: right;">0.344</td>
+<td style="text-align: right;">0.046</td>
+<td style="text-align: center;">[0.253, 0.435]</td>
+<td style="text-align: right;">1.411</td>
+<td style="text-align: center;">[1.288, 1.545]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">justification</td>
 <td style="text-align: right;">0.246</td>
 <td style="text-align: right;">0.041</td>
-<td style="text-align: center;">[0.165, 0.327]</td>
+<td style="text-align: center;">[0.166, 0.327]</td>
 <td style="text-align: right;">1.279</td>
-<td style="text-align: center;">[1.179, 1.386]</td>
+<td style="text-align: center;">[1.180, 1.387]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">IH_score</td>
-<td style="text-align: right;">0.040</td>
-<td style="text-align: right;">0.036</td>
-<td style="text-align: center;">[-0.030, 0.111]</td>
-<td style="text-align: right;">1.041</td>
-<td style="text-align: center;">[0.970, 1.117]</td>
-<td style="text-align: right;">.260</td>
+<td style="text-align: right;">0.044</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[0.010, 0.078]</td>
+<td style="text-align: right;">1.045</td>
+<td style="text-align: center;">[1.010, 1.081]</td>
+<td style="text-align: right;">.010</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">AOT_score</td>
-<td style="text-align: right;">0.155</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[0.089, 0.220]</td>
-<td style="text-align: right;">1.168</td>
-<td style="text-align: center;">[1.094, 1.247]</td>
+<td style="text-align: right;">0.100</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[0.067, 0.132]</td>
+<td style="text-align: right;">1.105</td>
+<td style="text-align: center;">[1.070, 1.141]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">IC_HI</td>
-<td style="text-align: right;">-0.011</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.074, 0.052]</td>
-<td style="text-align: right;">0.989</td>
-<td style="text-align: center;">[0.928, 1.053]</td>
-<td style="text-align: right;">.726</td>
+<td style="text-align: right;">0.026</td>
+<td style="text-align: right;">0.015</td>
+<td style="text-align: center;">[-0.004, 0.056]</td>
+<td style="text-align: right;">1.026</td>
+<td style="text-align: center;">[0.996, 1.057]</td>
+<td style="text-align: right;">.092</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">IC_VI</td>
-<td style="text-align: right;">-0.052</td>
-<td style="text-align: right;">0.035</td>
-<td style="text-align: center;">[-0.120, 0.016]</td>
-<td style="text-align: right;">0.949</td>
-<td style="text-align: center;">[0.887, 1.016]</td>
-<td style="text-align: right;">.133</td>
+<td style="text-align: right;">-0.054</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.087, -0.021]</td>
+<td style="text-align: right;">0.948</td>
+<td style="text-align: center;">[0.917, 0.980]</td>
+<td style="text-align: right;">.002</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">IC_HC</td>
-<td style="text-align: right;">-0.099</td>
-<td style="text-align: right;">0.036</td>
-<td style="text-align: center;">[-0.169, -0.028]</td>
-<td style="text-align: right;">0.906</td>
-<td style="text-align: center;">[0.845, 0.972]</td>
-<td style="text-align: right;">.006</td>
+<td style="text-align: right;">-0.066</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.099, -0.032]</td>
+<td style="text-align: right;">0.937</td>
+<td style="text-align: center;">[0.906, 0.968]</td>
+<td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">IC_VC</td>
-<td style="text-align: right;">-0.027</td>
-<td style="text-align: right;">0.036</td>
-<td style="text-align: center;">[-0.097, 0.043]</td>
-<td style="text-align: right;">0.973</td>
-<td style="text-align: center;">[0.907, 1.044]</td>
-<td style="text-align: right;">.450</td>
+<td style="text-align: right;">-0.014</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.047, 0.018]</td>
+<td style="text-align: right;">0.986</td>
+<td style="text-align: center;">[0.954, 1.019]</td>
+<td style="text-align: right;">.389</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">feedback:justification</td>
-<td style="text-align: right;">-0.054</td>
-<td style="text-align: right;">0.058</td>
-<td style="text-align: center;">[-0.168, 0.059]</td>
+<td style="text-align: right;">-0.055</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: center;">[-0.168, 0.058]</td>
 <td style="text-align: right;">0.947</td>
-<td style="text-align: center;">[0.846, 1.061]</td>
-<td style="text-align: right;">.347</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IH_score</td>
-<td style="text-align: right;">0.011</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.084, 0.105]</td>
-<td style="text-align: right;">1.011</td>
-<td style="text-align: center;">[0.920, 1.111]</td>
-<td style="text-align: right;">.823</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:AOT_score</td>
-<td style="text-align: right;">-0.058</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[-0.146, 0.030]</td>
-<td style="text-align: right;">0.944</td>
-<td style="text-align: center;">[0.864, 1.031]</td>
-<td style="text-align: right;">.198</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HI</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: right;">0.043</td>
-<td style="text-align: center;">[-0.053, 0.116]</td>
-<td style="text-align: right;">1.032</td>
-<td style="text-align: center;">[0.948, 1.123]</td>
-<td style="text-align: right;">.467</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VI</td>
-<td style="text-align: right;">-0.003</td>
-<td style="text-align: right;">0.047</td>
-<td style="text-align: center;">[-0.095, 0.088]</td>
-<td style="text-align: right;">0.997</td>
-<td style="text-align: center;">[0.910, 1.092]</td>
-<td style="text-align: right;">.946</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HC</td>
-<td style="text-align: right;">0.015</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.078, 0.109]</td>
-<td style="text-align: right;">1.015</td>
-<td style="text-align: center;">[0.925, 1.115]</td>
-<td style="text-align: right;">.749</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VC</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.048, 0.139]</td>
-<td style="text-align: right;">1.047</td>
-<td style="text-align: center;">[0.954, 1.149]</td>
-<td style="text-align: right;">.337</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IH_score</td>
-<td style="text-align: right;">-0.001</td>
-<td style="text-align: right;">0.049</td>
-<td style="text-align: center;">[-0.097, 0.094]</td>
-<td style="text-align: right;">0.999</td>
-<td style="text-align: center;">[0.908, 1.099]</td>
-<td style="text-align: right;">.979</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:AOT_score</td>
-<td style="text-align: right;">-0.082</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.171, 0.008]</td>
-<td style="text-align: right;">0.922</td>
-<td style="text-align: center;">[0.842, 1.008]</td>
-<td style="text-align: right;">.075</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_HI</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: right;">0.044</td>
-<td style="text-align: center;">[-0.054, 0.118]</td>
-<td style="text-align: right;">1.032</td>
-<td style="text-align: center;">[0.947, 1.125]</td>
-<td style="text-align: right;">.471</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_VI</td>
-<td style="text-align: right;">-0.004</td>
-<td style="text-align: right;">0.047</td>
-<td style="text-align: center;">[-0.096, 0.089]</td>
-<td style="text-align: right;">0.996</td>
-<td style="text-align: center;">[0.908, 1.093]</td>
-<td style="text-align: right;">.938</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_HC</td>
-<td style="text-align: right;">0.061</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.033, 0.155]</td>
-<td style="text-align: right;">1.063</td>
-<td style="text-align: center;">[0.967, 1.168]</td>
-<td style="text-align: right;">.207</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_VC</td>
-<td style="text-align: right;">-0.002</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.095, 0.092]</td>
-<td style="text-align: right;">0.998</td>
-<td style="text-align: center;">[0.909, 1.096]</td>
-<td style="text-align: right;">.973</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IH_score</td>
-<td style="text-align: right;">-0.005</td>
-<td style="text-align: right;">0.067</td>
-<td style="text-align: center;">[-0.136, 0.127]</td>
-<td style="text-align: right;">0.995</td>
-<td style="text-align: center;">[0.873, 1.135]</td>
-<td style="text-align: right;">.943</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:AOT_score</td>
-<td style="text-align: right;">0.060</td>
-<td style="text-align: right;">0.063</td>
-<td style="text-align: center;">[-0.063, 0.184]</td>
-<td style="text-align: right;">1.062</td>
-<td style="text-align: center;">[0.939, 1.202]</td>
+<td style="text-align: center;">[0.846, 1.059]</td>
 <td style="text-align: right;">.339</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HI</td>
-<td style="text-align: right;">0.015</td>
-<td style="text-align: right;">0.060</td>
-<td style="text-align: center;">[-0.103, 0.133]</td>
-<td style="text-align: right;">1.015</td>
-<td style="text-align: center;">[0.902, 1.142]</td>
-<td style="text-align: right;">.807</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VI</td>
-<td style="text-align: right;">0.004</td>
-<td style="text-align: right;">0.065</td>
-<td style="text-align: center;">[-0.125, 0.132]</td>
-<td style="text-align: right;">1.004</td>
-<td style="text-align: center;">[0.883, 1.141]</td>
-<td style="text-align: right;">.956</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HC</td>
-<td style="text-align: right;">-0.021</td>
-<td style="text-align: right;">0.066</td>
-<td style="text-align: center;">[-0.151, 0.108]</td>
-<td style="text-align: right;">0.979</td>
-<td style="text-align: center;">[0.860, 1.114]</td>
-<td style="text-align: right;">.746</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VC</td>
-<td style="text-align: right;">-0.037</td>
-<td style="text-align: right;">0.065</td>
-<td style="text-align: center;">[-0.165, 0.092]</td>
-<td style="text-align: right;">0.964</td>
-<td style="text-align: center;">[0.848, 1.096]</td>
-<td style="text-align: right;">.576</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">SD (Country: (Intercept))</td>
-<td style="text-align: right;">0.417</td>
+<td style="text-align: right;">0.420</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9236,7 +9614,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </tr>
 <tr class="even">
 <td style="text-align: left;">SD (Country: feedback)</td>
-<td style="text-align: right;">0.134</td>
+<td style="text-align: right;">0.121</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9254,7 +9632,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </tr>
 <tr class="even">
 <td style="text-align: left;">SD (Country: feedback:justification)</td>
-<td style="text-align: right;">0.054</td>
+<td style="text-align: right;">0.049</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9302,7 +9680,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 </div>
 <div style="page-break-after: always;"></div>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;b78b1d5677322a11caed63da4b6018f2&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;5e826ed1ee7b294c3567b90b5f450ffa&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Model for H2-H3, including all individual differences measures as predictors.</caption>
@@ -9329,259 +9707,97 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">(Intercept)</td>
-<td style="text-align: right;">-0.505</td>
-<td style="text-align: right;">0.227</td>
-<td style="text-align: center;">[-0.949, -0.061]</td>
-<td style="text-align: right;">0.604</td>
-<td style="text-align: center;">[0.387, 0.941]</td>
+<td style="text-align: right;">-0.503</td>
+<td style="text-align: right;">0.226</td>
+<td style="text-align: center;">[-0.946, -0.059]</td>
+<td style="text-align: right;">0.605</td>
+<td style="text-align: center;">[0.388, 0.942]</td>
 <td style="text-align: right;">.026</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">feedback</td>
 <td style="text-align: right;">0.646</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[0.585, 0.707]</td>
+<td style="text-align: right;">0.030</td>
+<td style="text-align: center;">[0.586, 0.706]</td>
 <td style="text-align: right;">1.908</td>
-<td style="text-align: center;">[1.796, 2.029]</td>
+<td style="text-align: center;">[1.797, 2.025]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">justification</td>
-<td style="text-align: right;">0.422</td>
-<td style="text-align: right;">0.039</td>
-<td style="text-align: center;">[0.346, 0.497]</td>
-<td style="text-align: right;">1.524</td>
-<td style="text-align: center;">[1.413, 1.644]</td>
+<td style="text-align: right;">0.418</td>
+<td style="text-align: right;">0.038</td>
+<td style="text-align: center;">[0.343, 0.492]</td>
+<td style="text-align: right;">1.519</td>
+<td style="text-align: center;">[1.409, 1.636]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">IH_score</td>
-<td style="text-align: right;">-0.049</td>
-<td style="text-align: right;">0.024</td>
-<td style="text-align: center;">[-0.097, -0.001]</td>
-<td style="text-align: right;">0.952</td>
-<td style="text-align: center;">[0.908, 0.999]</td>
-<td style="text-align: right;">.045</td>
+<td style="text-align: right;">-0.032</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[-0.055, -0.009]</td>
+<td style="text-align: right;">0.969</td>
+<td style="text-align: center;">[0.946, 0.992]</td>
+<td style="text-align: right;">.008</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">AOT_score</td>
-<td style="text-align: right;">0.298</td>
-<td style="text-align: right;">0.023</td>
-<td style="text-align: center;">[0.253, 0.344]</td>
-<td style="text-align: right;">1.347</td>
-<td style="text-align: center;">[1.287, 1.410]</td>
+<td style="text-align: right;">0.275</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[0.252, 0.298]</td>
+<td style="text-align: right;">1.317</td>
+<td style="text-align: center;">[1.287, 1.347]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">IC_HI</td>
-<td style="text-align: right;">-0.070</td>
-<td style="text-align: right;">0.021</td>
-<td style="text-align: center;">[-0.112, -0.028]</td>
-<td style="text-align: right;">0.932</td>
-<td style="text-align: center;">[0.894, 0.972]</td>
-<td style="text-align: right;">.001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">IC_VI</td>
-<td style="text-align: right;">0.043</td>
-<td style="text-align: right;">0.023</td>
-<td style="text-align: center;">[-0.002, 0.089]</td>
-<td style="text-align: right;">1.044</td>
-<td style="text-align: center;">[0.998, 1.093]</td>
-<td style="text-align: right;">.062</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IC_HC</td>
-<td style="text-align: right;">-0.094</td>
-<td style="text-align: right;">0.024</td>
-<td style="text-align: center;">[-0.141, -0.047]</td>
-<td style="text-align: right;">0.910</td>
-<td style="text-align: center;">[0.868, 0.954]</td>
+<td style="text-align: right;">-0.038</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: center;">[-0.059, -0.017]</td>
+<td style="text-align: right;">0.963</td>
+<td style="text-align: center;">[0.943, 0.983]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">IC_VI</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[0.034, 0.080]</td>
+<td style="text-align: right;">1.059</td>
+<td style="text-align: center;">[1.035, 1.083]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HC</td>
+<td style="text-align: right;">-0.033</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[-0.057, -0.010]</td>
+<td style="text-align: right;">0.967</td>
+<td style="text-align: center;">[0.945, 0.990]</td>
+<td style="text-align: right;">.005</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;">IC_VC</td>
-<td style="text-align: right;">-0.094</td>
-<td style="text-align: right;">0.024</td>
-<td style="text-align: center;">[-0.140, -0.048]</td>
-<td style="text-align: right;">0.910</td>
-<td style="text-align: center;">[0.869, 0.953]</td>
+<td style="text-align: right;">-0.082</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[-0.105, -0.059]</td>
+<td style="text-align: right;">0.921</td>
+<td style="text-align: center;">[0.900, 0.943]</td>
 <td style="text-align: right;">&lt; .001</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">feedback:justification</td>
-<td style="text-align: right;">-0.039</td>
-<td style="text-align: right;">0.049</td>
-<td style="text-align: center;">[-0.135, 0.058]</td>
-<td style="text-align: right;">0.962</td>
-<td style="text-align: center;">[0.873, 1.060]</td>
-<td style="text-align: right;">.432</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IH_score</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[-0.018, 0.111]</td>
-<td style="text-align: right;">1.047</td>
-<td style="text-align: center;">[0.982, 1.117]</td>
-<td style="text-align: right;">.158</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:AOT_score</td>
-<td style="text-align: right;">-0.072</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.133, -0.010]</td>
-<td style="text-align: right;">0.931</td>
-<td style="text-align: center;">[0.875, 0.990]</td>
-<td style="text-align: right;">.022</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HI</td>
-<td style="text-align: right;">0.028</td>
-<td style="text-align: right;">0.029</td>
-<td style="text-align: center;">[-0.029, 0.086]</td>
-<td style="text-align: right;">1.029</td>
-<td style="text-align: center;">[0.971, 1.090]</td>
-<td style="text-align: right;">.337</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VI</td>
-<td style="text-align: right;">0.017</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.046, 0.079]</td>
-<td style="text-align: right;">1.017</td>
-<td style="text-align: center;">[0.955, 1.082]</td>
-<td style="text-align: right;">.603</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HC</td>
-<td style="text-align: right;">0.064</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[0.001, 0.128]</td>
-<td style="text-align: right;">1.066</td>
-<td style="text-align: center;">[1.001, 1.136]</td>
-<td style="text-align: right;">.047</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VC</td>
-<td style="text-align: right;">0.064</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[0.001, 0.127]</td>
-<td style="text-align: right;">1.066</td>
-<td style="text-align: center;">[1.001, 1.136]</td>
-<td style="text-align: right;">.045</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IH_score</td>
-<td style="text-align: right;">-0.003</td>
-<td style="text-align: right;">0.034</td>
-<td style="text-align: center;">[-0.069, 0.063]</td>
-<td style="text-align: right;">0.997</td>
-<td style="text-align: center;">[0.933, 1.065]</td>
-<td style="text-align: right;">.920</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:AOT_score</td>
-<td style="text-align: right;">-0.019</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.081, 0.044]</td>
-<td style="text-align: right;">0.982</td>
-<td style="text-align: center;">[0.922, 1.045]</td>
-<td style="text-align: right;">.563</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_HI</td>
-<td style="text-align: right;">0.042</td>
-<td style="text-align: right;">0.030</td>
-<td style="text-align: center;">[-0.017, 0.101]</td>
-<td style="text-align: right;">1.043</td>
-<td style="text-align: center;">[0.983, 1.106]</td>
-<td style="text-align: right;">.162</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_VI</td>
-<td style="text-align: right;">0.038</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[-0.026, 0.101]</td>
-<td style="text-align: right;">1.038</td>
-<td style="text-align: center;">[0.974, 1.107]</td>
-<td style="text-align: right;">.248</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_HC</td>
-<td style="text-align: right;">0.063</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[-0.002, 0.128]</td>
-<td style="text-align: right;">1.065</td>
-<td style="text-align: center;">[0.998, 1.137]</td>
-<td style="text-align: right;">.058</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_VC</td>
-<td style="text-align: right;">-0.018</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.082, 0.045]</td>
-<td style="text-align: right;">0.982</td>
-<td style="text-align: center;">[0.921, 1.046]</td>
-<td style="text-align: right;">.570</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IH_score</td>
-<td style="text-align: right;">-0.020</td>
-<td style="text-align: right;">0.047</td>
-<td style="text-align: center;">[-0.112, 0.072]</td>
-<td style="text-align: right;">0.980</td>
-<td style="text-align: center;">[0.894, 1.075]</td>
-<td style="text-align: right;">.672</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:AOT_score</td>
-<td style="text-align: right;">0.102</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[0.014, 0.190]</td>
-<td style="text-align: right;">1.107</td>
-<td style="text-align: center;">[1.014, 1.209]</td>
-<td style="text-align: right;">.024</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HI</td>
-<td style="text-align: right;">-0.017</td>
-<td style="text-align: right;">0.042</td>
-<td style="text-align: center;">[-0.100, 0.065]</td>
-<td style="text-align: right;">0.983</td>
-<td style="text-align: center;">[0.905, 1.067]</td>
-<td style="text-align: right;">.678</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VI</td>
-<td style="text-align: right;">-0.054</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.144, 0.035]</td>
-<td style="text-align: right;">0.947</td>
-<td style="text-align: center;">[0.866, 1.036]</td>
-<td style="text-align: right;">.235</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HC</td>
-<td style="text-align: right;">-0.015</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.105, 0.075]</td>
-<td style="text-align: right;">0.985</td>
-<td style="text-align: center;">[0.900, 1.078]</td>
-<td style="text-align: right;">.745</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VC</td>
-<td style="text-align: right;">-0.042</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.131, 0.048]</td>
-<td style="text-align: right;">0.959</td>
-<td style="text-align: center;">[0.877, 1.049]</td>
+<td style="text-align: right;">-0.046</td>
+<td style="text-align: right;">0.050</td>
+<td style="text-align: center;">[-0.143, 0.052]</td>
+<td style="text-align: right;">0.955</td>
+<td style="text-align: center;">[0.867, 1.053]</td>
 <td style="text-align: right;">.359</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">SD (Country: (Intercept))</td>
-<td style="text-align: right;">0.440</td>
+<td style="text-align: right;">0.443</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9590,7 +9806,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </tr>
 <tr class="even">
 <td style="text-align: left;">SD (Country: feedback)</td>
-<td style="text-align: right;">0.068</td>
+<td style="text-align: right;">0.062</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9599,7 +9815,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </tr>
 <tr class="odd">
 <td style="text-align: left;">SD (Country: justification)</td>
-<td style="text-align: right;">0.151</td>
+<td style="text-align: right;">0.148</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9608,7 +9824,396 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </tr>
 <tr class="even">
 <td style="text-align: left;">SD (Country: feedback:justification)</td>
-<td style="text-align: right;">0.163</td>
+<td style="text-align: right;">0.169</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.530</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">47264</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>These multivariable models estimate associations between standardized individual-difference scores and the correction outcomes while including the planned country and problem random effects. Coefficients are conditional on the other scale scores in the same model.</p>
+</section>
+<section id="individual-differences-and-corrective-behaviour-within-country-centring" class="level3" data-number="1.7.4">
+<h3 data-number="1.7.4" class="anchored" data-anchor-id="individual-differences-and-corrective-behaviour-within-country-centring"><span class="header-section-number">1.7.4</span> Individual differences and corrective behaviour (within-country centring)</h3>
+<p>Scores are centered within country so fitted coefficients use within-country variation rather than between-country differences in scale means.</p>
+<div style="page-break-after: always;"></div>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;e02d615ecdd5746b03202a06fc66567a&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>H1 model with within-country-centred IH and cultural-tendency scores (AOT omitted).</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.250</td>
+<td style="text-align: right;">0.205</td>
+<td style="text-align: center;">[-0.152, 0.651]</td>
+<td style="text-align: right;">1.284</td>
+<td style="text-align: center;">[0.859, 1.917]</td>
+<td style="text-align: right;">.223</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.344</td>
+<td style="text-align: right;">0.046</td>
+<td style="text-align: center;">[0.253, 0.435]</td>
+<td style="text-align: right;">1.411</td>
+<td style="text-align: center;">[1.288, 1.545]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.246</td>
+<td style="text-align: right;">0.041</td>
+<td style="text-align: center;">[0.166, 0.327]</td>
+<td style="text-align: right;">1.279</td>
+<td style="text-align: center;">[1.180, 1.387]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IH_score_wc</td>
+<td style="text-align: right;">0.045</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[0.012, 0.078]</td>
+<td style="text-align: right;">1.046</td>
+<td style="text-align: center;">[1.012, 1.081]</td>
+<td style="text-align: right;">.007</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AOT_score_wc</td>
+<td style="text-align: right;">0.088</td>
+<td style="text-align: right;">0.015</td>
+<td style="text-align: center;">[0.058, 0.118]</td>
+<td style="text-align: right;">1.092</td>
+<td style="text-align: center;">[1.060, 1.126]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HI_wc</td>
+<td style="text-align: right;">0.027</td>
+<td style="text-align: right;">0.015</td>
+<td style="text-align: center;">[-0.003, 0.056]</td>
+<td style="text-align: right;">1.027</td>
+<td style="text-align: center;">[0.997, 1.057]</td>
+<td style="text-align: right;">.074</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VI_wc</td>
+<td style="text-align: right;">-0.045</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[-0.076, -0.014]</td>
+<td style="text-align: right;">0.956</td>
+<td style="text-align: center;">[0.927, 0.986]</td>
+<td style="text-align: right;">.004</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HC_wc</td>
+<td style="text-align: right;">-0.064</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[-0.095, -0.032]</td>
+<td style="text-align: right;">0.938</td>
+<td style="text-align: center;">[0.909, 0.969]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VC_wc</td>
+<td style="text-align: right;">-0.009</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[-0.040, 0.022]</td>
+<td style="text-align: right;">0.991</td>
+<td style="text-align: center;">[0.961, 1.023]</td>
+<td style="text-align: right;">.578</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">-0.055</td>
+<td style="text-align: right;">0.057</td>
+<td style="text-align: center;">[-0.168, 0.058]</td>
+<td style="text-align: right;">0.946</td>
+<td style="text-align: center;">[0.846, 1.059]</td>
+<td style="text-align: right;">.339</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.470</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.120</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.049</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.468</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">23807</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div style="page-break-after: always;"></div>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;b6bb99f33cf49366fba4ede4f1e558d4&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>H2–H3 model with within-country-centred IH and cultural-tendency scores (AOT omitted).</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">-0.542</td>
+<td style="text-align: right;">0.230</td>
+<td style="text-align: center;">[-0.993, -0.092]</td>
+<td style="text-align: right;">0.581</td>
+<td style="text-align: center;">[0.371, 0.912]</td>
+<td style="text-align: right;">.018</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.646</td>
+<td style="text-align: right;">0.031</td>
+<td style="text-align: center;">[0.586, 0.706]</td>
+<td style="text-align: right;">1.908</td>
+<td style="text-align: center;">[1.796, 2.026]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.418</td>
+<td style="text-align: right;">0.038</td>
+<td style="text-align: center;">[0.343, 0.492]</td>
+<td style="text-align: right;">1.518</td>
+<td style="text-align: center;">[1.409, 1.636]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IH_score_wc</td>
+<td style="text-align: right;">-0.030</td>
+<td style="text-align: right;">0.012</td>
+<td style="text-align: center;">[-0.053, -0.007]</td>
+<td style="text-align: right;">0.970</td>
+<td style="text-align: center;">[0.949, 0.993]</td>
+<td style="text-align: right;">.010</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AOT_score_wc</td>
+<td style="text-align: right;">0.256</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: center;">[0.235, 0.278]</td>
+<td style="text-align: right;">1.292</td>
+<td style="text-align: center;">[1.265, 1.320]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HI_wc</td>
+<td style="text-align: right;">-0.036</td>
+<td style="text-align: right;">0.010</td>
+<td style="text-align: center;">[-0.056, -0.015]</td>
+<td style="text-align: right;">0.965</td>
+<td style="text-align: center;">[0.946, 0.985]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VI_wc</td>
+<td style="text-align: right;">0.054</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: center;">[0.033, 0.076]</td>
+<td style="text-align: right;">1.056</td>
+<td style="text-align: center;">[1.034, 1.079]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HC_wc</td>
+<td style="text-align: right;">-0.031</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: center;">[-0.053, -0.009]</td>
+<td style="text-align: right;">0.969</td>
+<td style="text-align: center;">[0.948, 0.991]</td>
+<td style="text-align: right;">.006</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VC_wc</td>
+<td style="text-align: right;">-0.076</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: center;">[-0.098, -0.054]</td>
+<td style="text-align: right;">0.927</td>
+<td style="text-align: center;">[0.907, 0.947]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">-0.046</td>
+<td style="text-align: right;">0.050</td>
+<td style="text-align: center;">[-0.144, 0.052]</td>
+<td style="text-align: right;">0.955</td>
+<td style="text-align: center;">[0.866, 1.053]</td>
+<td style="text-align: right;">.356</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.519</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.065</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: justification)</td>
+<td style="text-align: right;">0.148</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.170</td>
 <td style="text-align: right;"></td>
 <td style="text-align: center;"></td>
 <td style="text-align: right;"></td>
@@ -9655,654 +10260,13 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </table>
 </div>
 </div>
-<p>These multivariable models estimate associations between standardized individual-difference scores and the correction outcomes while including the planned country and problem random effects. Coefficients are conditional on the other scale scores in the same model.</p>
-</section>
-<section id="individual-differences-and-corrective-behaviour-within-country-centring" class="level3" data-number="1.7.4">
-<h3 data-number="1.7.4" class="anchored" data-anchor-id="individual-differences-and-corrective-behaviour-within-country-centring"><span class="header-section-number">1.7.4</span> Individual differences and corrective behaviour (within-country centring)</h3>
-<p>Scores are centered within country so fitted coefficients use within-country variation rather than between-country differences in scale means. AOT scores are centered for completeness but are omitted from the fitted formulas in this specification; the models include IH and the four IC subscales.</p>
-<div style="page-break-after: always;"></div>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;63921fb7edc67c02ae9df57824a989dc&quot;]">
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<caption>H1 model with within-country-centred IH and cultural-tendency scores (AOT omitted).</caption>
-<colgroup>
-<col style="width: 35%">
-<col style="width: 8%">
-<col style="width: 5%">
-<col style="width: 17%">
-<col style="width: 10%">
-<col style="width: 15%">
-<col style="width: 7%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Predictor</th>
-<th style="text-align: right;">Estimate</th>
-<th style="text-align: right;">SE</th>
-<th style="text-align: center;">95% CI</th>
-<th style="text-align: right;">Odds ratio</th>
-<th style="text-align: center;">OR 95% CI</th>
-<th style="text-align: right;">p-value</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">(Intercept)</td>
-<td style="text-align: right;">0.253</td>
-<td style="text-align: right;">0.205</td>
-<td style="text-align: center;">[-0.149, 0.655]</td>
-<td style="text-align: right;">1.288</td>
-<td style="text-align: center;">[0.862, 1.926]</td>
-<td style="text-align: right;">.217</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback</td>
-<td style="text-align: right;">0.337</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[0.246, 0.428]</td>
-<td style="text-align: right;">1.401</td>
-<td style="text-align: center;">[1.279, 1.535]</td>
-<td style="text-align: right;">&lt; .001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification</td>
-<td style="text-align: right;">0.245</td>
-<td style="text-align: right;">0.041</td>
-<td style="text-align: center;">[0.164, 0.325]</td>
-<td style="text-align: right;">1.277</td>
-<td style="text-align: center;">[1.178, 1.385]</td>
-<td style="text-align: right;">&lt; .001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IH_score_wc</td>
-<td style="text-align: right;">0.097</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[0.032, 0.162]</td>
-<td style="text-align: right;">1.102</td>
-<td style="text-align: center;">[1.033, 1.176]</td>
-<td style="text-align: right;">.003</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">IC_HI_wc</td>
-<td style="text-align: right;">-0.002</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.065, 0.060]</td>
-<td style="text-align: right;">0.998</td>
-<td style="text-align: center;">[0.937, 1.062]</td>
-<td style="text-align: right;">.943</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IC_VI_wc</td>
-<td style="text-align: right;">-0.050</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: center;">[-0.115, 0.015]</td>
-<td style="text-align: right;">0.951</td>
-<td style="text-align: center;">[0.891, 1.015]</td>
-<td style="text-align: right;">.128</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">IC_HC_wc</td>
-<td style="text-align: right;">-0.096</td>
-<td style="text-align: right;">0.035</td>
-<td style="text-align: center;">[-0.165, -0.026]</td>
-<td style="text-align: right;">0.909</td>
-<td style="text-align: center;">[0.848, 0.974]</td>
-<td style="text-align: right;">.007</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IC_VC_wc</td>
-<td style="text-align: right;">-0.048</td>
-<td style="text-align: right;">0.034</td>
-<td style="text-align: center;">[-0.114, 0.019]</td>
-<td style="text-align: right;">0.954</td>
-<td style="text-align: center;">[0.892, 1.019]</td>
-<td style="text-align: right;">.161</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification</td>
-<td style="text-align: right;">-0.049</td>
-<td style="text-align: right;">0.057</td>
-<td style="text-align: center;">[-0.162, 0.063]</td>
-<td style="text-align: right;">0.952</td>
-<td style="text-align: center;">[0.851, 1.065]</td>
-<td style="text-align: right;">.390</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IH_score_wc</td>
-<td style="text-align: right;">-0.008</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[-0.096, 0.080]</td>
-<td style="text-align: right;">0.992</td>
-<td style="text-align: center;">[0.908, 1.083]</td>
-<td style="text-align: right;">.855</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HI_wc</td>
-<td style="text-align: right;">0.024</td>
-<td style="text-align: right;">0.043</td>
-<td style="text-align: center;">[-0.059, 0.108]</td>
-<td style="text-align: right;">1.025</td>
-<td style="text-align: center;">[0.942, 1.114]</td>
-<td style="text-align: right;">.570</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VI_wc</td>
-<td style="text-align: right;">-0.003</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[-0.091, 0.085]</td>
-<td style="text-align: right;">0.997</td>
-<td style="text-align: center;">[0.913, 1.088]</td>
-<td style="text-align: right;">.943</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HC_wc</td>
-<td style="text-align: right;">0.016</td>
-<td style="text-align: right;">0.047</td>
-<td style="text-align: center;">[-0.076, 0.108]</td>
-<td style="text-align: right;">1.016</td>
-<td style="text-align: center;">[0.927, 1.114]</td>
-<td style="text-align: right;">.736</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VC_wc</td>
-<td style="text-align: right;">0.060</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[-0.029, 0.149]</td>
-<td style="text-align: right;">1.062</td>
-<td style="text-align: center;">[0.972, 1.161]</td>
-<td style="text-align: right;">.183</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IH_score_wc</td>
-<td style="text-align: right;">-0.039</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.129, 0.050]</td>
-<td style="text-align: right;">0.962</td>
-<td style="text-align: center;">[0.879, 1.052]</td>
-<td style="text-align: right;">.391</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_HI_wc</td>
-<td style="text-align: right;">0.020</td>
-<td style="text-align: right;">0.044</td>
-<td style="text-align: center;">[-0.065, 0.106]</td>
-<td style="text-align: right;">1.021</td>
-<td style="text-align: center;">[0.937, 1.112]</td>
-<td style="text-align: right;">.639</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_VI_wc</td>
-<td style="text-align: right;">0.001</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.088, 0.091]</td>
-<td style="text-align: right;">1.001</td>
-<td style="text-align: center;">[0.915, 1.095]</td>
-<td style="text-align: right;">.978</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_HC_wc</td>
-<td style="text-align: right;">0.062</td>
-<td style="text-align: right;">0.048</td>
-<td style="text-align: center;">[-0.031, 0.156]</td>
-<td style="text-align: right;">1.064</td>
-<td style="text-align: center;">[0.969, 1.169]</td>
-<td style="text-align: right;">.191</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_VC_wc</td>
-<td style="text-align: right;">0.005</td>
-<td style="text-align: right;">0.046</td>
-<td style="text-align: center;">[-0.085, 0.095]</td>
-<td style="text-align: right;">1.005</td>
-<td style="text-align: center;">[0.918, 1.100]</td>
-<td style="text-align: right;">.915</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IH_score_wc</td>
-<td style="text-align: right;">0.018</td>
-<td style="text-align: right;">0.063</td>
-<td style="text-align: center;">[-0.106, 0.142]</td>
-<td style="text-align: right;">1.018</td>
-<td style="text-align: center;">[0.899, 1.153]</td>
-<td style="text-align: right;">.776</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HI_wc</td>
-<td style="text-align: right;">0.033</td>
-<td style="text-align: right;">0.060</td>
-<td style="text-align: center;">[-0.084, 0.150]</td>
-<td style="text-align: right;">1.034</td>
-<td style="text-align: center;">[0.920, 1.162]</td>
-<td style="text-align: right;">.575</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VI_wc</td>
-<td style="text-align: right;">-0.004</td>
-<td style="text-align: right;">0.063</td>
-<td style="text-align: center;">[-0.128, 0.120]</td>
-<td style="text-align: right;">0.996</td>
-<td style="text-align: center;">[0.880, 1.127]</td>
-<td style="text-align: right;">.949</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HC_wc</td>
-<td style="text-align: right;">-0.025</td>
-<td style="text-align: right;">0.065</td>
-<td style="text-align: center;">[-0.153, 0.103]</td>
-<td style="text-align: right;">0.975</td>
-<td style="text-align: center;">[0.858, 1.109]</td>
-<td style="text-align: right;">.702</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VC_wc</td>
-<td style="text-align: right;">-0.032</td>
-<td style="text-align: right;">0.063</td>
-<td style="text-align: center;">[-0.156, 0.092]</td>
-<td style="text-align: right;">0.969</td>
-<td style="text-align: center;">[0.856, 1.096]</td>
-<td style="text-align: right;">.613</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (Country: (Intercept))</td>
-<td style="text-align: right;">0.468</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">SD (Country: feedback)</td>
-<td style="text-align: right;">0.120</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (Country: justification)</td>
-<td style="text-align: right;">0.000</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">SD (Country: feedback:justification)</td>
-<td style="text-align: right;">0.047</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (problem: (Intercept))</td>
-<td style="text-align: right;">0.469</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">N</td>
-<td style="text-align: right;">23807</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">N Country</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">N problem</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<div style="page-break-after: always;"></div>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;dd06d098d4d10c8f4481153386bc6a60&quot;]">
-<div class="cell-output-display">
-<table class="caption-top table table-sm table-striped small">
-<caption>H2–H3 model with within-country-centred IH and cultural-tendency scores (AOT omitted).</caption>
-<colgroup>
-<col style="width: 35%">
-<col style="width: 8%">
-<col style="width: 5%">
-<col style="width: 17%">
-<col style="width: 10%">
-<col style="width: 15%">
-<col style="width: 7%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Predictor</th>
-<th style="text-align: right;">Estimate</th>
-<th style="text-align: right;">SE</th>
-<th style="text-align: center;">95% CI</th>
-<th style="text-align: right;">Odds ratio</th>
-<th style="text-align: center;">OR 95% CI</th>
-<th style="text-align: right;">p-value</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">(Intercept)</td>
-<td style="text-align: right;">-0.533</td>
-<td style="text-align: right;">0.227</td>
-<td style="text-align: center;">[-0.977, -0.088]</td>
-<td style="text-align: right;">0.587</td>
-<td style="text-align: center;">[0.377, 0.915]</td>
-<td style="text-align: right;">.019</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback</td>
-<td style="text-align: right;">0.634</td>
-<td style="text-align: right;">0.030</td>
-<td style="text-align: center;">[0.575, 0.694]</td>
-<td style="text-align: right;">1.886</td>
-<td style="text-align: center;">[1.776, 2.002]</td>
-<td style="text-align: right;">&lt; .001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification</td>
-<td style="text-align: right;">0.412</td>
-<td style="text-align: right;">0.038</td>
-<td style="text-align: center;">[0.338, 0.487]</td>
-<td style="text-align: right;">1.510</td>
-<td style="text-align: center;">[1.402, 1.627]</td>
-<td style="text-align: right;">&lt; .001</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IH_score_wc</td>
-<td style="text-align: right;">0.051</td>
-<td style="text-align: right;">0.022</td>
-<td style="text-align: center;">[0.007, 0.095]</td>
-<td style="text-align: right;">1.052</td>
-<td style="text-align: center;">[1.007, 1.099]</td>
-<td style="text-align: right;">.023</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">IC_HI_wc</td>
-<td style="text-align: right;">-0.057</td>
-<td style="text-align: right;">0.021</td>
-<td style="text-align: center;">[-0.098, -0.016]</td>
-<td style="text-align: right;">0.944</td>
-<td style="text-align: center;">[0.906, 0.984]</td>
-<td style="text-align: right;">.006</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IC_VI_wc</td>
-<td style="text-align: right;">0.020</td>
-<td style="text-align: right;">0.022</td>
-<td style="text-align: center;">[-0.023, 0.064]</td>
-<td style="text-align: right;">1.021</td>
-<td style="text-align: center;">[0.977, 1.066]</td>
-<td style="text-align: right;">.356</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">IC_HC_wc</td>
-<td style="text-align: right;">-0.065</td>
-<td style="text-align: right;">0.023</td>
-<td style="text-align: center;">[-0.111, -0.019]</td>
-<td style="text-align: right;">0.937</td>
-<td style="text-align: center;">[0.895, 0.981]</td>
-<td style="text-align: right;">.005</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">IC_VC_wc</td>
-<td style="text-align: right;">-0.139</td>
-<td style="text-align: right;">0.022</td>
-<td style="text-align: center;">[-0.183, -0.095]</td>
-<td style="text-align: right;">0.870</td>
-<td style="text-align: center;">[0.833, 0.909]</td>
-<td style="text-align: right;">&lt; .001</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification</td>
-<td style="text-align: right;">-0.045</td>
-<td style="text-align: right;">0.051</td>
-<td style="text-align: center;">[-0.145, 0.054]</td>
-<td style="text-align: right;">0.956</td>
-<td style="text-align: center;">[0.865, 1.056]</td>
-<td style="text-align: right;">.372</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IH_score_wc</td>
-<td style="text-align: right;">0.023</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.037, 0.083]</td>
-<td style="text-align: right;">1.023</td>
-<td style="text-align: center;">[0.963, 1.086]</td>
-<td style="text-align: right;">.461</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HI_wc</td>
-<td style="text-align: right;">0.025</td>
-<td style="text-align: right;">0.029</td>
-<td style="text-align: center;">[-0.032, 0.081]</td>
-<td style="text-align: right;">1.025</td>
-<td style="text-align: center;">[0.969, 1.085]</td>
-<td style="text-align: right;">.393</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VI_wc</td>
-<td style="text-align: right;">0.030</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.030, 0.090]</td>
-<td style="text-align: right;">1.030</td>
-<td style="text-align: center;">[0.970, 1.094]</td>
-<td style="text-align: right;">.331</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:IC_HC_wc</td>
-<td style="text-align: right;">0.040</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.022, 0.103]</td>
-<td style="text-align: right;">1.041</td>
-<td style="text-align: center;">[0.978, 1.108]</td>
-<td style="text-align: right;">.203</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:IC_VC_wc</td>
-<td style="text-align: right;">0.074</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[0.014, 0.134]</td>
-<td style="text-align: right;">1.077</td>
-<td style="text-align: center;">[1.014, 1.144]</td>
-<td style="text-align: right;">.016</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IH_score_wc</td>
-<td style="text-align: right;">-0.007</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.069, 0.054]</td>
-<td style="text-align: right;">0.993</td>
-<td style="text-align: center;">[0.934, 1.056]</td>
-<td style="text-align: right;">.817</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_HI_wc</td>
-<td style="text-align: right;">0.037</td>
-<td style="text-align: right;">0.029</td>
-<td style="text-align: center;">[-0.021, 0.095]</td>
-<td style="text-align: right;">1.038</td>
-<td style="text-align: center;">[0.980, 1.099]</td>
-<td style="text-align: right;">.209</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_VI_wc</td>
-<td style="text-align: right;">0.037</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.023, 0.098]</td>
-<td style="text-align: right;">1.038</td>
-<td style="text-align: center;">[0.977, 1.103]</td>
-<td style="text-align: right;">.227</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">justification:IC_HC_wc</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: right;">0.032</td>
-<td style="text-align: center;">[-0.031, 0.096]</td>
-<td style="text-align: right;">1.033</td>
-<td style="text-align: center;">[0.969, 1.101]</td>
-<td style="text-align: right;">.316</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">justification:IC_VC_wc</td>
-<td style="text-align: right;">-0.007</td>
-<td style="text-align: right;">0.031</td>
-<td style="text-align: center;">[-0.068, 0.053]</td>
-<td style="text-align: right;">0.993</td>
-<td style="text-align: center;">[0.934, 1.055]</td>
-<td style="text-align: right;">.812</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IH_score_wc</td>
-<td style="text-align: right;">0.000</td>
-<td style="text-align: right;">0.044</td>
-<td style="text-align: center;">[-0.086, 0.086]</td>
-<td style="text-align: right;">1.000</td>
-<td style="text-align: center;">[0.918, 1.090]</td>
-<td style="text-align: right;">.997</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HI_wc</td>
-<td style="text-align: right;">-0.015</td>
-<td style="text-align: right;">0.041</td>
-<td style="text-align: center;">[-0.095, 0.066]</td>
-<td style="text-align: right;">0.986</td>
-<td style="text-align: center;">[0.909, 1.068]</td>
-<td style="text-align: right;">.723</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VI_wc</td>
-<td style="text-align: right;">-0.071</td>
-<td style="text-align: right;">0.044</td>
-<td style="text-align: center;">[-0.156, 0.015]</td>
-<td style="text-align: right;">0.932</td>
-<td style="text-align: center;">[0.855, 1.015]</td>
-<td style="text-align: right;">.104</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">feedback:justification:IC_HC_wc</td>
-<td style="text-align: right;">0.016</td>
-<td style="text-align: right;">0.045</td>
-<td style="text-align: center;">[-0.073, 0.104]</td>
-<td style="text-align: right;">1.016</td>
-<td style="text-align: center;">[0.930, 1.110]</td>
-<td style="text-align: right;">.729</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">feedback:justification:IC_VC_wc</td>
-<td style="text-align: right;">-0.050</td>
-<td style="text-align: right;">0.044</td>
-<td style="text-align: center;">[-0.136, 0.035]</td>
-<td style="text-align: right;">0.951</td>
-<td style="text-align: center;">[0.873, 1.036]</td>
-<td style="text-align: right;">.248</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (Country: (Intercept))</td>
-<td style="text-align: right;">0.512</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">SD (Country: feedback)</td>
-<td style="text-align: right;">0.064</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (Country: justification)</td>
-<td style="text-align: right;">0.146</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">SD (Country: feedback:justification)</td>
-<td style="text-align: right;">0.183</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">SD (problem: (Intercept))</td>
-<td style="text-align: right;">0.524</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">N</td>
-<td style="text-align: right;">47264</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">N Country</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">N problem</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: center;"></td>
-<td style="text-align: right;"></td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
 <p>Compare these estimates with the preceding pooled-score models: within-country centering changes the target to individual differences relative to each country’s mean.</p>
 <div style="page-break-after: always;"></div>
 </section>
 <section id="community-and-student-sample-differences" class="level3" data-number="1.7.5">
 <h3 data-number="1.7.5" class="anchored" data-anchor-id="community-and-student-sample-differences"><span class="header-section-number">1.7.5</span> Community and Student Sample Differences</h3>
 <p>The source <code>Sample</code> field contains missing and non-standard entries. The first table records the raw labels before any repair; the second locates missing or invalid labels by country and lab. For analysis, invalid labels are treated as missing and are inferred only when all valid records from the same country–lab combination identify one sample type.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;5fb6dd1aa8c58ec7a7b187c139cb57b2&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;90db8f8636e1fd24322264ac2fbc9a56&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Raw values in the Sample field after the preregistered exclusions.</caption>
@@ -10502,7 +10466,7 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 </div>
 </div>
 <p>After repair, sample type is joined back to the analysis datasets by participant. The sample-type models below therefore include only records confidently classified as Student or Community; unresolved cases remain outside those comparisons.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;c4558dea336500e5b49e4fe8cee4ffdd&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;b38096a0763abc46b414527e3ecbdff4&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Model for H1, including sample type (Community vs.&nbsp;Student) as fixed-effect.</caption>
@@ -10849,9 +10813,994 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 <p>These models estimate differences in outcomes between Community and Student samples and allow the treatment effects to vary by sample type. The sample-label tables above shows how raw labels were cleaned and which values could not be resolved.</p>
 <div style="page-break-after: always;"></div>
 </section>
-<section id="confidence-calibration-and-intellectual-humility" class="level3" data-number="1.7.6">
-<h3 data-number="1.7.6" class="anchored" data-anchor-id="confidence-calibration-and-intellectual-humility"><span class="header-section-number">1.7.6</span> Confidence Calibration and Intellectual Humility</h3>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;37ea8c62ca294d3f55b3e5a5cbbbde3b&quot;]">
+<section id="exploratory-h1-analyses-with-the-alternative-denominator" class="level3" data-number="1.7.6">
+<h3 data-number="1.7.6" class="anchored" data-anchor-id="exploratory-h1-analyses-with-the-alternative-denominator"><span class="header-section-number">1.7.6</span> Exploratory H1 analyses with the alternative denominator</h3>
+<p>These models repeat the five exploratory analyses of the H1 outcome among trials answered correctly in deliberation, with the H1 exclusions described above. An outcome of 1 indicates an intuitive error that was corrected. The model specifications match their analytical-plan counterparts.</p>
+<section id="continuous-global-collectivism" class="level4" data-number="1.7.6.1">
+<h4 data-number="1.7.6.1" class="anchored" data-anchor-id="continuous-global-collectivism"><span class="header-section-number">1.7.6.1</span> Continuous global collectivism</h4>
+<p>The two models allow the experimental effects to vary with the Global Collectivism Index (GCI). The GDP-adjusted model uses the same log GDP standardisation as the corresponding model above. The prediction curves use the observed GCI range of each fitted sample.</p>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;c12eeb9ffc1fe57d3eac4736bb970046&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Analysis samples and GCI ranges under the alternative H1 denominator.</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Model</th>
+<th style="text-align: right;">Trials</th>
+<th style="text-align: right;">Participants</th>
+<th style="text-align: right;">Countries</th>
+<th style="text-align: right;">Minimum GCI</th>
+<th style="text-align: right;">Maximum GCI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">GCI</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: right;">10300</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">-1.35</td>
+<td style="text-align: right;">1.46</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">GCI + GDP</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: right;">10300</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">-1.35</td>
+<td style="text-align: right;">1.46</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Continuous GCI with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.465</td>
+<td style="text-align: right;">0.230</td>
+<td style="text-align: center;">[0.014, 0.917]</td>
+<td style="text-align: right;">1.593</td>
+<td style="text-align: center;">[1.014, 2.502]</td>
+<td style="text-align: right;">.043</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.193</td>
+<td style="text-align: right;">0.064</td>
+<td style="text-align: center;">[0.068, 0.318]</td>
+<td style="text-align: right;">1.213</td>
+<td style="text-align: center;">[1.071, 1.374]</td>
+<td style="text-align: right;">.002</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.240</td>
+<td style="text-align: right;">0.058</td>
+<td style="text-align: center;">[0.125, 0.354]</td>
+<td style="text-align: right;">1.271</td>
+<td style="text-align: center;">[1.133, 1.425]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CGI</td>
+<td style="text-align: right;">-0.355</td>
+<td style="text-align: right;">0.086</td>
+<td style="text-align: center;">[-0.522, -0.187]</td>
+<td style="text-align: right;">0.701</td>
+<td style="text-align: center;">[0.593, 0.830]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">-0.092</td>
+<td style="text-align: right;">0.079</td>
+<td style="text-align: center;">[-0.246, 0.062]</td>
+<td style="text-align: right;">0.912</td>
+<td style="text-align: center;">[0.782, 1.064]</td>
+<td style="text-align: right;">.241</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:CGI</td>
+<td style="text-align: right;">0.071</td>
+<td style="text-align: right;">0.075</td>
+<td style="text-align: center;">[-0.076, 0.218]</td>
+<td style="text-align: right;">1.073</td>
+<td style="text-align: center;">[0.926, 1.243]</td>
+<td style="text-align: right;">.347</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification:CGI</td>
+<td style="text-align: right;">0.158</td>
+<td style="text-align: right;">0.067</td>
+<td style="text-align: center;">[0.027, 0.289]</td>
+<td style="text-align: right;">1.171</td>
+<td style="text-align: center;">[1.027, 1.335]</td>
+<td style="text-align: right;">.018</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification:CGI</td>
+<td style="text-align: right;">-0.204</td>
+<td style="text-align: right;">0.090</td>
+<td style="text-align: center;">[-0.380, -0.027]</td>
+<td style="text-align: right;">0.816</td>
+<td style="text-align: center;">[0.684, 0.973]</td>
+<td style="text-align: right;">.024</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.373</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.172</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.538</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Continuous GCI and GDP per capita with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.463</td>
+<td style="text-align: right;">0.233</td>
+<td style="text-align: center;">[0.005, 0.920]</td>
+<td style="text-align: right;">1.589</td>
+<td style="text-align: center;">[1.005, 2.510]</td>
+<td style="text-align: right;">.047</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.193</td>
+<td style="text-align: right;">0.064</td>
+<td style="text-align: center;">[0.068, 0.318]</td>
+<td style="text-align: right;">1.213</td>
+<td style="text-align: center;">[1.071, 1.374]</td>
+<td style="text-align: right;">.002</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.240</td>
+<td style="text-align: right;">0.058</td>
+<td style="text-align: center;">[0.125, 0.354]</td>
+<td style="text-align: right;">1.271</td>
+<td style="text-align: center;">[1.133, 1.425]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">CGI</td>
+<td style="text-align: right;">-0.365</td>
+<td style="text-align: right;">0.181</td>
+<td style="text-align: center;">[-0.720, -0.010]</td>
+<td style="text-align: right;">0.694</td>
+<td style="text-align: center;">[0.487, 0.990]</td>
+<td style="text-align: right;">.044</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">log_GDP_pc_z</td>
+<td style="text-align: right;">-0.009</td>
+<td style="text-align: right;">0.135</td>
+<td style="text-align: center;">[-0.274, 0.257]</td>
+<td style="text-align: right;">0.991</td>
+<td style="text-align: center;">[0.760, 1.292]</td>
+<td style="text-align: right;">.948</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">-0.092</td>
+<td style="text-align: right;">0.079</td>
+<td style="text-align: center;">[-0.246, 0.062]</td>
+<td style="text-align: right;">0.912</td>
+<td style="text-align: center;">[0.782, 1.064]</td>
+<td style="text-align: right;">.241</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">feedback:CGI</td>
+<td style="text-align: right;">0.071</td>
+<td style="text-align: right;">0.075</td>
+<td style="text-align: center;">[-0.076, 0.218]</td>
+<td style="text-align: right;">1.073</td>
+<td style="text-align: center;">[0.926, 1.244]</td>
+<td style="text-align: right;">.346</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">justification:CGI</td>
+<td style="text-align: right;">0.158</td>
+<td style="text-align: right;">0.067</td>
+<td style="text-align: center;">[0.027, 0.289]</td>
+<td style="text-align: right;">1.171</td>
+<td style="text-align: center;">[1.027, 1.335]</td>
+<td style="text-align: right;">.018</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">feedback:justification:CGI</td>
+<td style="text-align: right;">-0.204</td>
+<td style="text-align: right;">0.090</td>
+<td style="text-align: center;">[-0.381, -0.027]</td>
+<td style="text-align: right;">0.816</td>
+<td style="text-align: center;">[0.684, 0.973]</td>
+<td style="text-align: right;">.024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.373</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.172</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.538</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;bdcb715bfab2b021582eaf089eecbca6&quot;]">
+<div class="cell-output-display">
+<div id="fig-h1-alternative-gci" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-h1-alternative-gci-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="results_files/figure-fig-h1-alternative-gci-1.png" class="img-fluid figure-img" width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-h1-alternative-gci-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: Predicted probability of correction among correct deliberative responses. Bands are pointwise 95% Wald intervals with random effects set to zero. The GDP-adjusted predictions hold standardised log GDP per capita at zero.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="individual-differences" class="level4" data-number="1.7.6.2">
+<h4 data-number="1.7.6.2" class="anchored" data-anchor-id="individual-differences"><span class="header-section-number">1.7.6.2</span> Individual differences</h4>
+<p>Both models include IH, AOT, and the four IC subscales. Scores are standardised over the eligible trials under this denominator. The second model centres scores within country and scales the centred scores, following the corresponding model above.</p>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;095581db079211c439108b5acb217839&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Individual differences with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.599</td>
+<td style="text-align: right;">0.230</td>
+<td style="text-align: center;">[0.148, 1.050]</td>
+<td style="text-align: right;">1.821</td>
+<td style="text-align: center;">[1.160, 2.858]</td>
+<td style="text-align: right;">.009</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.148</td>
+<td style="text-align: right;">0.053</td>
+<td style="text-align: center;">[0.044, 0.251]</td>
+<td style="text-align: right;">1.159</td>
+<td style="text-align: center;">[1.045, 1.286]</td>
+<td style="text-align: right;">.005</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.153</td>
+<td style="text-align: right;">0.044</td>
+<td style="text-align: center;">[0.066, 0.240]</td>
+<td style="text-align: right;">1.165</td>
+<td style="text-align: center;">[1.068, 1.271]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IH_score</td>
+<td style="text-align: right;">0.048</td>
+<td style="text-align: right;">0.018</td>
+<td style="text-align: center;">[0.013, 0.084]</td>
+<td style="text-align: right;">1.049</td>
+<td style="text-align: center;">[1.013, 1.087]</td>
+<td style="text-align: right;">.008</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AOT_score</td>
+<td style="text-align: right;">0.048</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[0.014, 0.082]</td>
+<td style="text-align: right;">1.050</td>
+<td style="text-align: center;">[1.015, 1.086]</td>
+<td style="text-align: right;">.005</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HI</td>
+<td style="text-align: right;">0.023</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[-0.009, 0.055]</td>
+<td style="text-align: right;">1.023</td>
+<td style="text-align: center;">[0.991, 1.056]</td>
+<td style="text-align: right;">.154</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VI</td>
+<td style="text-align: right;">-0.062</td>
+<td style="text-align: right;">0.018</td>
+<td style="text-align: center;">[-0.098, -0.027]</td>
+<td style="text-align: right;">0.939</td>
+<td style="text-align: center;">[0.907, 0.973]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HC</td>
+<td style="text-align: right;">-0.060</td>
+<td style="text-align: right;">0.018</td>
+<td style="text-align: center;">[-0.095, -0.024]</td>
+<td style="text-align: right;">0.942</td>
+<td style="text-align: center;">[0.909, 0.976]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VC</td>
+<td style="text-align: right;">0.007</td>
+<td style="text-align: right;">0.018</td>
+<td style="text-align: center;">[-0.027, 0.042]</td>
+<td style="text-align: right;">1.007</td>
+<td style="text-align: center;">[0.973, 1.042]</td>
+<td style="text-align: right;">.683</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">0.021</td>
+<td style="text-align: right;">0.060</td>
+<td style="text-align: center;">[-0.097, 0.139]</td>
+<td style="text-align: right;">1.021</td>
+<td style="text-align: center;">[0.907, 1.149]</td>
+<td style="text-align: right;">.729</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.409</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.180</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.035</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.538</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">22560</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Within-country centred individual differences with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 17%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.587</td>
+<td style="text-align: right;">0.231</td>
+<td style="text-align: center;">[0.134, 1.040]</td>
+<td style="text-align: right;">1.798</td>
+<td style="text-align: center;">[1.143, 2.829]</td>
+<td style="text-align: right;">.011</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.147</td>
+<td style="text-align: right;">0.053</td>
+<td style="text-align: center;">[0.043, 0.251]</td>
+<td style="text-align: right;">1.158</td>
+<td style="text-align: center;">[1.044, 1.286]</td>
+<td style="text-align: right;">.006</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.153</td>
+<td style="text-align: right;">0.044</td>
+<td style="text-align: center;">[0.066, 0.240]</td>
+<td style="text-align: right;">1.165</td>
+<td style="text-align: center;">[1.068, 1.271]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IH_score_wc</td>
+<td style="text-align: right;">0.049</td>
+<td style="text-align: right;">0.018</td>
+<td style="text-align: center;">[0.015, 0.083]</td>
+<td style="text-align: right;">1.050</td>
+<td style="text-align: center;">[1.015, 1.087]</td>
+<td style="text-align: right;">.005</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AOT_score_wc</td>
+<td style="text-align: right;">0.040</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[0.008, 0.072]</td>
+<td style="text-align: right;">1.041</td>
+<td style="text-align: center;">[1.009, 1.075]</td>
+<td style="text-align: right;">.013</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HI_wc</td>
+<td style="text-align: right;">0.024</td>
+<td style="text-align: right;">0.016</td>
+<td style="text-align: center;">[-0.007, 0.054]</td>
+<td style="text-align: right;">1.024</td>
+<td style="text-align: center;">[0.993, 1.056]</td>
+<td style="text-align: right;">.131</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VI_wc</td>
+<td style="text-align: right;">-0.053</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.085, -0.020]</td>
+<td style="text-align: right;">0.948</td>
+<td style="text-align: center;">[0.918, 0.980]</td>
+<td style="text-align: right;">.001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IC_HC_wc</td>
+<td style="text-align: right;">-0.058</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.092, -0.025]</td>
+<td style="text-align: right;">0.943</td>
+<td style="text-align: center;">[0.912, 0.975]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IC_VC_wc</td>
+<td style="text-align: right;">0.011</td>
+<td style="text-align: right;">0.017</td>
+<td style="text-align: center;">[-0.022, 0.044]</td>
+<td style="text-align: right;">1.011</td>
+<td style="text-align: center;">[0.978, 1.045]</td>
+<td style="text-align: right;">.513</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">0.021</td>
+<td style="text-align: right;">0.060</td>
+<td style="text-align: center;">[-0.097, 0.139]</td>
+<td style="text-align: right;">1.021</td>
+<td style="text-align: center;">[0.907, 1.150]</td>
+<td style="text-align: right;">.727</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.438</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.182</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.037</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.539</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">22560</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="community-and-student-sample-differences-1" class="level4" data-number="1.7.6.3">
+<h4 data-number="1.7.6.3" class="anchored" data-anchor-id="community-and-student-sample-differences-1"><span class="header-section-number">1.7.6.3</span> Community and student sample differences</h4>
+<p>This model uses the repaired sample labels described above and allows the experimental effects to vary between Community and Student samples.</p>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;810dd7e2e39d8bb628e17436e149bf1f&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Community and Student samples with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 16%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 7%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Predictor</th>
+<th style="text-align: right;">Estimate</th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: center;">95% CI</th>
+<th style="text-align: right;">Odds ratio</th>
+<th style="text-align: center;">OR 95% CI</th>
+<th style="text-align: right;">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(Intercept)</td>
+<td style="text-align: right;">0.437</td>
+<td style="text-align: right;">0.232</td>
+<td style="text-align: center;">[-0.018, 0.893]</td>
+<td style="text-align: right;">1.549</td>
+<td style="text-align: center;">[0.982, 2.442]</td>
+<td style="text-align: right;">.060</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">feedback</td>
+<td style="text-align: right;">0.153</td>
+<td style="text-align: right;">0.053</td>
+<td style="text-align: center;">[0.049, 0.257]</td>
+<td style="text-align: right;">1.165</td>
+<td style="text-align: center;">[1.050, 1.293]</td>
+<td style="text-align: right;">.004</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">justification</td>
+<td style="text-align: right;">0.151</td>
+<td style="text-align: right;">0.045</td>
+<td style="text-align: center;">[0.063, 0.239]</td>
+<td style="text-align: right;">1.163</td>
+<td style="text-align: center;">[1.065, 1.269]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SampleStudent</td>
+<td style="text-align: right;">0.255</td>
+<td style="text-align: right;">0.040</td>
+<td style="text-align: center;">[0.177, 0.333]</td>
+<td style="text-align: right;">1.290</td>
+<td style="text-align: center;">[1.193, 1.395]</td>
+<td style="text-align: right;">&lt; .001</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">feedback:justification</td>
+<td style="text-align: right;">0.027</td>
+<td style="text-align: right;">0.061</td>
+<td style="text-align: center;">[-0.093, 0.147]</td>
+<td style="text-align: right;">1.027</td>
+<td style="text-align: center;">[0.911, 1.158]</td>
+<td style="text-align: right;">.662</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: (Intercept))</td>
+<td style="text-align: right;">0.434</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: feedback)</td>
+<td style="text-align: right;">0.179</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (Country: justification)</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SD (Country: feedback:justification)</td>
+<td style="text-align: right;">0.047</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SD (problem: (Intercept))</td>
+<td style="text-align: right;">0.541</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N</td>
+<td style="text-align: right;">22211</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">N Country</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">N problem</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;55669ef93b78b669d147162a48055d9f&quot;]">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Diagnostics for exploratory models with the alternative H1 denominator.</caption>
+<colgroup>
+<col style="width: 27%">
+<col style="width: 6%">
+<col style="width: 8%">
+<col style="width: 13%">
+<col style="width: 44%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Model</th>
+<th style="text-align: right;">Trials</th>
+<th style="text-align: left;">Singular</th>
+<th style="text-align: left;">Optimizer_code</th>
+<th style="text-align: left;">Convergence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Continuous GCI</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">boundary (singular) fit: see help(‘isSingular’)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Continuous GCI + GDP</td>
+<td style="text-align: right;">22565</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">boundary (singular) fit: see help(‘isSingular’)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Individual differences</td>
+<td style="text-align: right;">22560</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">boundary (singular) fit: see help(‘isSingular’)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Within-country centred scores</td>
+<td style="text-align: right;">22560</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">boundary (singular) fit: see help(‘isSingular’)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Community and Student samples</td>
+<td style="text-align: right;">22211</td>
+<td style="text-align: left;">TRUE</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">boundary (singular) fit: see help(‘isSingular’)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div style="page-break-after: always;"></div>
+</section>
+</section>
+<section id="confidence-calibration-and-intellectual-humility" class="level3" data-number="1.7.7">
+<h3 data-number="1.7.7" class="anchored" data-anchor-id="confidence-calibration-and-intellectual-humility"><span class="header-section-number">1.7.7</span> Confidence Calibration and Intellectual Humility</h3>
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;b2a69ba7e5a07d7de7aba9704099e1a6&quot;]">
 <div class="cell-output-display">
 <div id="fig-calibration" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -10859,13 +11808,13 @@ Figure&nbsp;4: Predicted probabilities from models including continuous GCI and 
 <img src="results_files/figure-fig-calibration-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;5: Participants’ estimated number of correct answers plotted against their actual number correct in the intuitive and reflective phases. The dashed diagonal marks perfect calibration; points above it indicate overestimation and points below it indicate underestimation.
+Figure&nbsp;6: Participants’ estimated number of correct answers plotted against their actual number correct in the intuitive and reflective phases. The dashed diagonal marks perfect calibration; points above it indicate overestimation and points below it indicate underestimation.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;fb97af31c2edb74aedef33cbb4ca5826&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;e63278e8340d68903dd6b3735b999ca4&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Generalised additive models predicting participants’ estimates of performance.</caption>
@@ -10986,12 +11935,12 @@ Figure&nbsp;5: Participants’ estimated number of correct answers plotted again
 </table>
 </div>
 </div>
-<section id="binned-observations-for-the-calibration-plots" class="level4" data-number="1.7.6.1">
-<h4 data-number="1.7.6.1" class="anchored" data-anchor-id="binned-observations-for-the-calibration-plots"><span class="header-section-number">1.7.6.1</span> Binned observations for the calibration plots</h4>
+<section id="binned-observations-for-the-calibration-plots" class="level4" data-number="1.7.7.1">
+<h4 data-number="1.7.7.1" class="anchored" data-anchor-id="binned-observations-for-the-calibration-plots"><span class="header-section-number">1.7.7.1</span> Binned observations for the calibration plots</h4>
 <p>The additional plot versions overlay participant-level mean estimates of performance, with <strong>±1 standard error</strong> bars. Only participants with complete data for the relevant phase and IH contribute to a bin. Accuracy levels <strong>1–6</strong> are displayed, giving 12 median-split points or 30 quintile points per phase; zero-correct observations remain in the fitted models and original plots.</p>
 <p>For the accuracy-axis plots, one median IH cutoff is calculated across participants in the calibration dataset and used for both phases and every accuracy level. Scores equal to the median belong to the lower group, so ties may make the group sizes unequal. Point shapes distinguish these two observed groups; the original three curves still show predictions at mean IH and ±1 SD, rather than predictions averaged over the median-split groups.</p>
 <p>For the IH-axis plots, participants are sorted by IH within each phase and accuracy level and divided into five bins with counts differing by at most one. Ties in IH are ordered by participant ID and may span bins. Points are placed at each bin’s mean IH and mean estimated performance, and their colours match the corresponding accuracy curves. Error bars describe variability across participant estimates; they are distinct from the model confidence bands.</p>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;29369d08d9ebba2ee949f9500c2be419&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;712556fe6d2df9504d1efc75887ac202&quot;]">
 <div class="cell-output-display">
 <div id="fig-calibration-model" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -10999,13 +11948,13 @@ Figure&nbsp;5: Participants’ estimated number of correct answers plotted again
 <img src="results_files/figure-fig-calibration-model-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibration-model-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;6: Generalised additive model predictions of estimated performance across actual accuracy, shown separately for the intuitive and reflective phases. Lines represent intellectual humility at its mean and ±1 SD; shaded regions are pointwise 95% confidence intervals. The dashed diagonal marks perfect calibration.
+Figure&nbsp;7: Generalised additive model predictions of estimated performance across actual accuracy, shown separately for the intuitive and reflective phases. Lines represent intellectual humility at its mean and ±1 SD; shaded regions are pointwise 95% confidence intervals. The dashed diagonal marks perfect calibration.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;95de8345f2ea574f19185f8a24b6aaff&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;34618062d39c9dbea397502cbf854e4c&quot;]">
 <div class="cell-output-display">
 <div id="fig-calibration-model-binned" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11013,14 +11962,14 @@ Figure&nbsp;6: Generalised additive model predictions of estimated performance a
 <img src="results_files/figure-fig-calibration-model-binned-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibration-model-binned-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;7: Gaussian GAM calibration curves with 12 observed means per phase (accuracy 1–6 × two IH median groups). Curves and bands retain the original mean/±1 SD IH predictions and pointwise 95% confidence intervals. Black point shapes indicate the two observed IH groups; bars show ±1 SE. Points are slightly dodged horizontally for visibility.
+Figure&nbsp;8: Gaussian GAM calibration curves with 12 observed means per phase (accuracy 1–6 × two IH median groups). Curves and bands retain the original mean/±1 SD IH predictions and pointwise 95% confidence intervals. Black point shapes indicate the two observed IH groups; bars show ±1 SE. Points are slightly dodged horizontally for visibility.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 <p>The binned observations make the calibration patterns easier to compare with the fitted curves while retaining uncertainty around each observed mean. Each accuracy level is shown separately for the two intellectual-humility groups.</p>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;fa33138e2fbb8236df15bc0ebeafa182&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;867bedf4fa6129bde2239afaec4a129d&quot;]">
 <div class="cell-output-display">
 <div id="fig-calibration-model-2" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11028,13 +11977,13 @@ Figure&nbsp;7: Gaussian GAM calibration curves with 12 observed means per phase 
 <img src="results_files/figure-fig-calibration-model-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibration-model-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;8: Generalised additive model predictions of estimated performance across intellectual humility, plotted separately by actual accuracy and phase. Shaded regions show pointwise 95% confidence intervals.
+Figure&nbsp;9: Generalised additive model predictions of estimated performance across intellectual humility, plotted separately by actual accuracy and phase. Shaded regions show pointwise 95% confidence intervals.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;47f49ed7294980216313a3c043123828&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;1ae238c2bcf8e03346a8e7cc64ab6f69&quot;]">
 <div class="cell-output-display">
 <div id="fig-calibration-ih-binned" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11042,7 +11991,7 @@ Figure&nbsp;8: Generalised additive model predictions of estimated performance a
 <img src="results_files/figure-fig-calibration-ih-binned-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-calibration-ih-binned-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9: Gaussian GAM estimates across IH with 30 observed means per phase (accuracy 1–6 × five equally sized IH bins within each accuracy level). Points are at bin means of IH and estimated performance; colours match the accuracy curves. Error bars show ±1 SE; shaded bands show pointwise 95% model confidence intervals.
+Figure&nbsp;10: Gaussian GAM estimates across IH with 30 observed means per phase (accuracy 1–6 × five equally sized IH bins within each accuracy level). Points are at bin means of IH and estimated performance; colours match the accuracy curves. Error bars show ±1 SE; shaded bands show pointwise 95% model confidence intervals.
 </figcaption>
 </figure>
 </div>
@@ -11050,13 +11999,13 @@ Figure&nbsp;9: Gaussian GAM estimates across IH with 30 observed means per phase
 </div>
 <div style="page-break-after: always;"></div>
 </section>
-<section id="robustness-analysis-quasibinomial-gams" class="level4" data-number="1.7.6.2">
-<h4 data-number="1.7.6.2" class="anchored" data-anchor-id="robustness-analysis-quasibinomial-gams"><span class="header-section-number">1.7.6.2</span> Robustness analysis: quasibinomial GAMs</h4>
+<section id="robustness-analysis-quasibinomial-gams" class="level4" data-number="1.7.7.2">
+<h4 data-number="1.7.7.2" class="anchored" data-anchor-id="robustness-analysis-quasibinomial-gams"><span class="header-section-number">1.7.7.2</span> Robustness analysis: quasibinomial GAMs</h4>
 <p>As a robustness analysis, we repeated the calibration analyses using quasibinomial GAMs. These models constrain predicted estimates to the possible 0–6 range while allowing for overdispersion relative to the binomial variance.</p>
 </section>
-<section id="model-estimates" class="level4" data-number="1.7.6.3">
-<h4 data-number="1.7.6.3" class="anchored" data-anchor-id="model-estimates"><span class="header-section-number">1.7.6.3</span> Model estimates</h4>
-<div id="tbl-gam-quasibinomial" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;aa22b833e72834edf2be58b4d89d2f0c&quot;]">
+<section id="model-estimates" class="level4" data-number="1.7.7.3">
+<h4 data-number="1.7.7.3" class="anchored" data-anchor-id="model-estimates"><span class="header-section-number">1.7.7.3</span> Model estimates</h4>
+<div id="tbl-gam-quasibinomial" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;a958638bc4fe54bf918f967515e8e7ad&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-gam-quasibinomial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;1: Quasibinomial generalised additive models predicting participants’ estimates of performance.
@@ -11194,9 +12143,9 @@ Table&nbsp;1: Quasibinomial generalised additive models predicting participants�
 <!-- dispersion_qbin -->
 <!-- ``` -->
 </section>
-<section id="predicted-calibration-curves" class="level4" data-number="1.7.6.4">
-<h4 data-number="1.7.6.4" class="anchored" data-anchor-id="predicted-calibration-curves"><span class="header-section-number">1.7.6.4</span> Predicted calibration curves</h4>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;ed7fdded3d7820986796afc70a68ba15&quot;]">
+<section id="predicted-calibration-curves" class="level4" data-number="1.7.7.4">
+<h4 data-number="1.7.7.4" class="anchored" data-anchor-id="predicted-calibration-curves"><span class="header-section-number">1.7.7.4</span> Predicted calibration curves</h4>
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;6745a5226e64407ac0019c22f23d4bdb&quot;]">
 <div class="cell-output-display">
 <div id="fig-gam-qbin-calibration" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11204,13 +12153,13 @@ Table&nbsp;1: Quasibinomial generalised additive models predicting participants�
 <img src="results_files/figure-fig-gam-qbin-calibration-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gam-qbin-calibration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;10: Quasibinomial robustness analysis of intellectual humility and calibration of estimated performance. Lines show model-predicted estimates at the mean and ±1 SD of intellectual humility; shaded bands indicate 95% confidence intervals. The dashed diagonal indicates perfect calibration.
+Figure&nbsp;11: Quasibinomial robustness analysis of intellectual humility and calibration of estimated performance. Lines show model-predicted estimates at the mean and ±1 SD of intellectual humility; shaded bands indicate 95% confidence intervals. The dashed diagonal indicates perfect calibration.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;25d5b0b11c939bdd39c30b39e4c78441&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;371034add83bab6d120abbe77a3e16db&quot;]">
 <div class="cell-output-display">
 <div id="fig-qbin-calibration-binned" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11218,16 +12167,16 @@ Figure&nbsp;10: Quasibinomial robustness analysis of intellectual humility and c
 <img src="results_files/figure-fig-qbin-calibration-binned-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qbin-calibration-binned-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;11: Quasibinomial GAM calibration curves with 12 observed means per phase (accuracy 1–6 × two IH median groups). Curves and bands retain the original mean/±1 SD IH predictions and pointwise 95% confidence intervals. Black point shapes indicate the two observed IH groups; bars show ±1 SE. Points are slightly dodged horizontally for visibility.
+Figure&nbsp;12: Quasibinomial GAM calibration curves with 12 observed means per phase (accuracy 1–6 × two IH median groups). Curves and bands retain the original mean/±1 SD IH predictions and pointwise 95% confidence intervals. Black point shapes indicate the two observed IH groups; bars show ±1 SE. Points are slightly dodged horizontally for visibility.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="intellectual-humility-interaction-plots" class="level4" data-number="1.7.6.5">
-<h4 data-number="1.7.6.5" class="anchored" data-anchor-id="intellectual-humility-interaction-plots"><span class="header-section-number">1.7.6.5</span> Intellectual humility interaction plots</h4>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;f524c6f32a695798614cdb8bef2cf6c2&quot;]">
+<section id="intellectual-humility-interaction-plots" class="level4" data-number="1.7.7.5">
+<h4 data-number="1.7.7.5" class="anchored" data-anchor-id="intellectual-humility-interaction-plots"><span class="header-section-number">1.7.7.5</span> Intellectual humility interaction plots</h4>
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;46bc77e9dff178de81f24789ed3645a9&quot;]">
 <div class="cell-output-display">
 <div id="fig-gam-qbin-IH" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11235,13 +12184,13 @@ Figure&nbsp;11: Quasibinomial GAM calibration curves with 12 observed means per 
 <img src="results_files/figure-fig-gam-qbin-IH-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gam-qbin-IH-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;12: Quasibinomial robustness analysis of intellectual humility, actual accuracy, and estimated performance. Lines show model-predicted estimates across the observed range of intellectual humility scores, separately for each level of actual accuracy; shaded bands indicate 95% confidence intervals.
+Figure&nbsp;13: Quasibinomial robustness analysis of intellectual humility, actual accuracy, and estimated performance. Lines show model-predicted estimates across the observed range of intellectual humility scores, separately for each level of actual accuracy; shaded bands indicate 95% confidence intervals.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;f334e1671dd44a9f2e7c316f35785bdb&quot;]">
+<div class="cell" data-layout-align="center" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;1667c3cda7bfe5ec1c995b5e343e7851&quot;]">
 <div class="cell-output-display">
 <div id="fig-qbin-ih-binned" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11249,7 +12198,7 @@ Figure&nbsp;12: Quasibinomial robustness analysis of intellectual humility, actu
 <img src="results_files/figure-fig-qbin-ih-binned-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-qbin-ih-binned-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;13: Quasibinomial GAM estimates across IH with 30 observed means per phase (accuracy 1–6 × five equally sized IH bins within each accuracy level). Points are at bin means of IH and estimated performance; colours match the accuracy curves. Error bars show ±1 SE; shaded bands show pointwise 95% model confidence intervals.
+Figure&nbsp;14: Quasibinomial GAM estimates across IH with 30 observed means per phase (accuracy 1–6 × five equally sized IH bins within each accuracy level). Points are at bin means of IH and estimated performance; colours match the accuracy curves. Error bars show ±1 SE; shaded bands show pointwise 95% model confidence intervals.
 </figcaption>
 </figure>
 </div>
@@ -11258,12 +12207,12 @@ Figure&nbsp;13: Quasibinomial GAM estimates across IH with 30 observed means per
 <div style="page-break-after: always;"></div>
 </section>
 </section>
-<section id="confidence-resolution-and-intellectual-humility" class="level3" data-number="1.7.7">
-<h3 data-number="1.7.7" class="anchored" data-anchor-id="confidence-resolution-and-intellectual-humility"><span class="header-section-number">1.7.7</span> Confidence Resolution and Intellectual Humility</h3>
+<section id="confidence-resolution-and-intellectual-humility" class="level3" data-number="1.7.8">
+<h3 data-number="1.7.8" class="anchored" data-anchor-id="confidence-resolution-and-intellectual-humility"><span class="header-section-number">1.7.8</span> Confidence Resolution and Intellectual Humility</h3>
 <p>Confidence resolution is the difference in confidence between correct and incorrect answers. Separate Gaussian GAMMs are fitted for the intuitive and reflective phases, with correctness-specific smooths of intellectual humility (IH), fixed problem effects, and participant random intercepts. Trials reporting external-resource use and trials with missing confidence, accuracy, or IH are excluded. IH is standardised once across participants before trial filtering. Curves below average equally over problems; the resolution contrast uses the full coefficient covariance matrix. Intervals are pointwise, not simultaneous, and Gaussian predictions are not constrained to the confidence scale.</p>
-<section id="confidence-curves-and-observed-means" class="level4" data-number="1.7.7.1">
-<h4 data-number="1.7.7.1" class="anchored" data-anchor-id="confidence-curves-and-observed-means"><span class="header-section-number">1.7.7.1</span> Confidence curves and observed means</h4>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;a25034a90b4733ce76bf68b856830d45&quot;]">
+<section id="confidence-curves-and-observed-means" class="level4" data-number="1.7.8.1">
+<h4 data-number="1.7.8.1" class="anchored" data-anchor-id="confidence-curves-and-observed-means"><span class="header-section-number">1.7.8.1</span> Confidence curves and observed means</h4>
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;5b4bf008479f30c2ea14102914fc7a26&quot;]">
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <caption>Trial-level confidence GAMMs: parametric effects and correctness-specific IH smooths.</caption>
@@ -11532,7 +12481,7 @@ Figure&nbsp;13: Quasibinomial GAM estimates across IH with 30 observed means per
 </div>
 </div>
 <p>The first table reports the fitted trial-level effects and smooth terms for each phase. The second summarizes convergence and other fit diagnostics for the participant-level mixed models.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;a2b6f97479ea957734b5cfde1d8e0c74&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;f1b9e71f28d87a41a71760238a9d573d&quot;]">
 <div class="cell-output-display">
 <div id="fig-confidence-resolution" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11540,17 +12489,17 @@ Figure&nbsp;13: Quasibinomial GAM estimates across IH with 30 observed means per
 <img src="results_files/figure-fig-confidence-resolution-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-confidence-resolution-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;14: Trial-level confidence by IH and correctness. Curves and pointwise 95% intervals average equally across problems. Points are problem-adjusted participant means grouped into 30 IH bins within phase and correctness; error bars are descriptive ±1 SE across participant means and exclude model-adjustment uncertainty. Dashed lines show mean participant accuracy, as a descriptive reference only.
+Figure&nbsp;15: Trial-level confidence by IH and correctness. Curves and pointwise 95% intervals average equally across problems. Points are problem-adjusted participant means grouped into 30 IH bins within phase and correctness; error bars are descriptive ±1 SE across participant means and exclude model-adjustment uncertainty. Dashed lines show mean participant accuracy, as a descriptive reference only.
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
 </section>
-<section id="resolution-contrasts" class="level4" data-number="1.7.7.2">
-<h4 data-number="1.7.7.2" class="anchored" data-anchor-id="resolution-contrasts"><span class="header-section-number">1.7.7.2</span> Resolution contrasts</h4>
+<section id="resolution-contrasts" class="level4" data-number="1.7.8.2">
+<h4 data-number="1.7.8.2" class="anchored" data-anchor-id="resolution-contrasts"><span class="header-section-number">1.7.8.2</span> Resolution contrasts</h4>
 <p>A positive contrast means higher confidence for correct than incorrect answers. Separate significant smooths do not themselves establish that resolution varies with IH; the contrast curve and its uncertainty address the difference directly.</p>
-<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;68e1bd5be99b83f26c8c10a8e8b3cf6a&quot;]">
+<div class="cell" data-cache.extra="[&quot;2933eba4642d8b5a9d0e36de83e1d234&quot;,&quot;82036e59374c324125cd8511ca52038a&quot;]">
 <div class="cell-output-display">
 <div id="fig-resolution-contrast" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -11558,7 +12507,7 @@ Figure&nbsp;14: Trial-level confidence by IH and correctness. Curves and pointwi
 <img src="results_files/figure-fig-resolution-contrast-1.png" class="img-fluid figure-img" width="768">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-resolution-contrast-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;15: Confidence resolution (correct minus incorrect) over the overlapping observed IH range. Bands are pointwise 95% intervals incorporating covariance between both fitted curves.
+Figure&nbsp;16: Confidence resolution (correct minus incorrect) over the overlapping observed IH range. Bands are pointwise 95% intervals incorporating covariance between both fitted curves.
 </figcaption>
 </figure>
 </div>
@@ -11603,24 +12552,32 @@ other attached packages:
 [21] ggplot2_3.5.2    tidyverse_2.0.0 
 
 loaded via a namespace (and not attached):
- [1] tidyselect_1.2.1   sjlabelled_1.2.0   viridisLite_0.4.2  farver_2.1.2      
- [5] fastmap_1.2.0      sjstats_0.19.1     digest_0.6.37      timechange_0.3.0  
- [9] lifecycle_1.0.4    magrittr_2.0.3     compiler_4.5.2     rlang_1.1.4       
-[13] tools_4.5.2        utf8_1.2.4         yaml_2.3.10        labeling_0.4.3    
-[17] htmlwidgets_1.6.4  bit_4.5.0          mnormt_2.1.1       xml2_1.3.6        
-[21] withr_3.0.1        grid_4.5.2         datawizard_1.1.0   stats4_4.5.2      
-[25] fansi_1.0.6        colorspace_2.1-1   scales_1.3.0       MASS_7.3-65       
-[29] insight_1.3.1      cli_3.6.3          rmarkdown_2.28     crayon_1.5.3      
-[33] generics_0.1.3     rstudioapi_0.17.1  performance_0.14.0 tzdb_0.4.0        
-[37] minqa_1.2.7        splines_4.5.2      parallel_4.5.2     vctrs_0.6.5       
-[41] boot_1.3-31        jsonlite_1.8.9     hms_1.1.3          bit64_4.5.2       
-[45] archive_1.1.12     systemfonts_1.2.3  glue_1.7.0         nloptr_2.1.1      
-[49] codetools_0.2-20   stringi_1.8.4      gtable_0.3.5       ggeffects_2.3.0   
-[53] quadprog_1.5-8     munsell_0.5.1      bspm_0.5.7         pillar_1.9.0      
-[57] htmltools_0.5.8.1  R6_2.5.1           textshaping_1.0.3  vroom_1.6.5       
-[61] evaluate_1.0.1     pbivnorm_0.6.0     lattice_0.22-7     backports_1.5.0   
-[65] broom_1.0.7        Rcpp_1.0.13        svglite_2.2.1      xfun_0.50         
-[69] sjmisc_2.8.10      pkgconfig_2.0.3   </code></pre>
+ [1] tidyselect_1.2.1    sjlabelled_1.2.0    viridisLite_0.4.2  
+ [4] farver_2.1.2        fastmap_1.2.0       sjstats_0.19.1     
+ [7] digest_0.6.37       timechange_0.3.0    lifecycle_1.0.4    
+[10] magrittr_2.0.3      compiler_4.5.2      rlang_1.1.4        
+[13] tools_4.5.2         utf8_1.2.4          yaml_2.3.10        
+[16] labeling_0.4.3      htmlwidgets_1.6.4   bit_4.5.0          
+[19] mnormt_2.1.1        xml2_1.3.6          withr_3.0.1        
+[22] grid_4.5.2          datawizard_1.1.0    stats4_4.5.2       
+[25] fansi_1.0.6         future_1.34.0       colorspace_2.1-1   
+[28] globals_0.16.3      scales_1.3.0        MASS_7.3-65        
+[31] insight_1.3.1       cli_3.6.3           rmarkdown_2.28     
+[34] crayon_1.5.3        generics_0.1.3      rstudioapi_0.17.1  
+[37] performance_0.14.0  tzdb_0.4.0          minqa_1.2.7        
+[40] splines_4.5.2       parallel_4.5.2      vctrs_0.6.5        
+[43] boot_1.3-31         jsonlite_1.8.9      hms_1.1.3          
+[46] bit64_4.5.2         archive_1.1.12      listenv_0.9.1      
+[49] systemfonts_1.2.3   parallelly_1.42.0   glue_1.7.0         
+[52] nloptr_2.1.1        codetools_0.2-20    stringi_1.8.4      
+[55] gtable_0.3.5        ggeffects_2.3.0     quadprog_1.5-8     
+[58] broom.mixed_0.2.9.6 munsell_0.5.1       bspm_0.5.7         
+[61] furrr_0.3.1         pillar_1.9.0        htmltools_0.5.8.1  
+[64] R6_2.5.1            textshaping_1.0.3   vroom_1.6.5        
+[67] evaluate_1.0.1      pbivnorm_0.6.0      lattice_0.22-7     
+[70] backports_1.5.0     broom_1.0.7         Rcpp_1.0.13        
+[73] svglite_2.2.1       xfun_0.50           sjmisc_2.8.10      
+[76] pkgconfig_2.0.3    </code></pre>
 </div>
 </div>
 </section>

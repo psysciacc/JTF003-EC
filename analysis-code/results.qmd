@@ -2881,6 +2881,82 @@ ggplot(pred_gci_gdp, aes(CGI, fit, colour = Feedback, fill = Feedback)) +
 
 All three measurement-invariance analyses are refitted on the sample surviving the preregistered exclusions and saved as fitted models in `results_cache/models/`. IH and AOT include countries with at least 100 participants; IC uses the 200-participant threshold. The alpha tables describe internal consistency, while the multi-group CFAs test whether the selected measurement parameters are comparable across countries.
 
+#### Pooled reliability and country medians
+
+The table reports raw Cronbach's alpha using the existing item scoring, with participants who answered every item of the relevant scale. The pooled 95% confidence intervals use Feldt's method. Each country with an estimable alpha contributes equally to the median, including countries below the sample-size thresholds used for measurement invariance. Country estimates from small samples can be unstable.
+
+```{r scale-alpha-summary-data, include=FALSE}
+scale_reliability_items <- list(
+  IH = IH_items, AOT = AOT_items, HI = HI_items, VI = VI_items,
+  HC = HC_items, VC = VC_items, GCBS = GCBS_items, CRS = CRS_items
+)
+scale_reliability_labels <- c(
+  IH = "Intellectual humility",
+  AOT = "Actively open-minded thinking",
+  HI = "Horizontal individualism",
+  VI = "Vertical individualism",
+  HC = "Horizontal collectivism",
+  VC = "Vertical collectivism",
+  GCBS = "Generic Conspiracist Beliefs Scale",
+  CRS = "Centrality of Religiosity Scale"
+)
+
+raw_alpha_complete <- function(items) {
+  items <- items[complete.cases(items), , drop = FALSE]
+  n <- nrow(items)
+  k <- ncol(items)
+  # Raw alpha uses the variance of the total score and the item variances.
+  alpha <- NA_real_
+  if (n >= 2L) {
+    total_variance <- var(rowSums(items))
+    if (total_variance > 0) {
+      alpha <- k / (k - 1) * (1 - sum(vapply(items, var, numeric(1))) / total_variance)
+    }
+  }
+  tibble(N_complete = n, alpha = alpha)
+}
+
+reliability_by_country <- d %>%
+  group_by(Country) %>%
+  group_modify(~ purrr::imap_dfr(scale_reliability_items, function(items, scale) {
+    raw_alpha_complete(.x[, items]) %>% mutate(Scale = scale, N = nrow(.x))
+  })) %>%
+  ungroup()
+
+reliability_pooled <- purrr::imap_dfr(scale_reliability_items, function(items, scale) {
+  result <- raw_alpha_complete(d[, items])
+  ci <- psych::alpha.ci(result$alpha, n.obs = result$N_complete,
+                        n.var = length(items), p.val = .05)
+  result %>% mutate(Scale = scale, lower = ci$lower.ci, upper = ci$upper.ci)
+})
+
+reliability_summary <- reliability_pooled %>%
+  left_join(
+    reliability_by_country %>%
+      group_by(Scale) %>%
+      summarise(median_alpha = median(alpha, na.rm = TRUE),
+                countries = sum(is.finite(alpha)), .groups = "drop"),
+    by = "Scale"
+  )
+
+saveRDS(list(pooled = reliability_summary, country = reliability_by_country),
+        file.path(v2_dir, "derived", "scale-reliability.rds"))
+```
+
+```{r scale-alpha-summary}
+reliability_summary %>%
+  transmute(
+    Scale = unname(scale_reliability_labels[Scale]),
+    `Pooled N` = N_complete,
+    `Pooled alpha` = sprintf("%.3f", alpha),
+    `95% CI` = sprintf("[%.3f, %.3f]", lower, upper),
+    `Median country alpha` = sprintf("%.3f", median_alpha),
+    `Countries in median` = countries
+  ) %>%
+  knitr::kable(booktabs = TRUE,
+               caption = "Pooled reliability and median country-level Cronbach's alpha.")
+```
+
 #### Intellectual humility
 
 ```{r v2-chunk-041}
@@ -3242,6 +3318,20 @@ The AOT model separates substantive AOT from the negative-wording factor. The me
 
 The 16 items are specified as four correlated factors: horizontal and vertical individualism, and horizontal and vertical collectivism. The analysis retains the 200-participant country threshold because earlier fits with smaller country samples produced inadmissible solutions; the diagnostics below evaluate the refitted models on the current preregistered exclusion sample.
 
+The country-level table gives raw alpha for horizontal individualism (HI), vertical individualism (VI), horizontal collectivism (HC), and vertical collectivism (VC). N is the number of participants in the country after the preregistered exclusions. An em dash indicates insufficient complete responses or zero variance in the subscale total.
+
+```{r ic-alpha-by-country}
+reliability_by_country %>%
+  filter(Scale %in% c("HI", "VI", "HC", "VC")) %>%
+  mutate(alpha = if_else(is.na(alpha), "—", sprintf("%.2f", alpha))) %>%
+  select(Country, N, Scale, alpha) %>%
+  pivot_wider(names_from = Scale, values_from = alpha) %>%
+  select(Country, N, HI, VI, HC, VC) %>%
+  arrange(desc(N), Country) %>%
+  knitr::kable(booktabs = TRUE, longtable = TRUE, align = c("l", rep("r", 5)),
+               caption = "Cronbach's alpha for the four Individualism–Collectivism subscales by country.")
+```
+
 ```{r v2-chunk-046}
 IC_items <- paste0("IC_", 1:16)
 
@@ -3423,14 +3513,14 @@ dat_Hother <- dat_Hother %>%
          IC_VC = scale(IC_VC))
 
 mH1_exploi <- v2_fit(glmer(
-  correct_phase2 ~ (feedback * justification) *
+  correct_phase2 ~ (feedback * justification) +
     (IH_score + AOT_score + IC_HI + IC_VI + IC_HC + IC_VC) +
     (feedback * justification || Country) + (1 | problem),
   family = binomial("logit"), data = dat_H1,
   control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
 ))
 m_all_exploi <- v2_fit(glmer(
-  corrected ~ (feedback * justification) *
+  corrected ~ (feedback * justification) +
     (IH_score + AOT_score + IC_HI + IC_VI + IC_HC + IC_VC) +
     (feedback * justification || Country) + (1 | problem),
   family = binomial("logit"), data = dat_Hother,
@@ -3455,7 +3545,7 @@ These multivariable models estimate associations between standardized individual
 
 ### Individual differences and corrective behaviour (within-country centring)
 
-Scores are centered within country so fitted coefficients use within-country variation rather than between-country differences in scale means. AOT scores are centered for completeness but are omitted from the fitted formulas in this specification; the models include IH and the four IC subscales.
+Scores are centered within country so fitted coefficients use within-country variation rather than between-country differences in scale means. 
 
 ```{r v2-chunk-053}
 
@@ -3508,8 +3598,8 @@ dat_Hother <- dat_Hother %>%
 
 mH1_exploi_v2 <- v2_fit(glmer(
   correct_phase2 ~
-    (feedback * justification) *
-    (IH_score_wc + # AOT_score_wc +
+    (feedback * justification) +
+    (IH_score_wc + AOT_score_wc +
      IC_HI_wc + IC_VI_wc + IC_HC_wc + IC_VC_wc) +
     (feedback * justification || Country) +
     (1 | problem),
@@ -3525,8 +3615,8 @@ saveRDS(mH1_exploi_v2, file.path(v2_dir, "derived", "mH1_exploi_v2.RDS"))
 
 m_all_exploi_v2 <- v2_fit(glmer(
   corrected ~
-    (feedback * justification) *
-    (IH_score_wc + # AOT_score_wc +
+    (feedback * justification) +
+    (IH_score_wc + AOT_score_wc +
      IC_HI_wc + IC_VI_wc + IC_HC_wc + IC_VC_wc) +
     (feedback * justification || Country) +
     (1 | problem),
@@ -3652,6 +3742,147 @@ model_table_2(m_all_explo_sampletype, caption="Model for H2-H3, including sample
 
 These models estimate differences in outcomes between Community and Student samples and allow the treatment effects to vary by sample type. The sample-label tables above shows how raw labels were cleaned and which values could not be resolved.
 
+
+\newpage
+
+### Exploratory H1 analyses with the alternative denominator
+
+These models repeat the five exploratory analyses of the H1 outcome among trials answered correctly in deliberation, with the H1 exclusions described above. An outcome of 1 indicates an intuitive error that was corrected. The model specifications match their analytical-plan counterparts.
+
+```{r h1-alt-exploratory-models, include=FALSE}
+h1_alt_exploratory <- dat_H1_alt %>%
+  left_join(
+    d_all_H1 %>% select(participant, problem, all_of(ID_vars), CGI, GDP_per_capita_current_USD),
+    by = c("participant", "problem"), relationship = "one-to-one"
+  ) %>%
+  left_join(sample_cleaned, by = "participant", relationship = "many-to-one")
+
+gci_H1_alt <- h1_alt_exploratory %>% filter(is.finite(CGI))
+gci_H1_alt_gdp <- gci_H1_alt %>%
+  filter(is.finite(GDP_per_capita_current_USD), GDP_per_capita_current_USD > 0) %>%
+  mutate(log_GDP_pc_z = (log(GDP_per_capita_current_USD) - gdp_scale$mean_log_GDP) /
+           gdp_scale$sd_log_GDP)
+
+h1_alt_scores <- h1_alt_exploratory %>%
+  mutate(across(all_of(ID_vars), ~ as.numeric(scale(.x)))) %>%
+  group_by(Country) %>%
+  mutate(across(all_of(ID_vars), ~ .x - mean(.x, na.rm = TRUE), .names = "{.col}_wc")) %>%
+  ungroup() %>%
+  mutate(across(all_of(paste0(ID_vars, "_wc")), ~ as.numeric(scale(.x))))
+
+mH1_alt_cgi <- v2_fit(glmer(
+  correct_phase2 ~ feedback * justification * CGI +
+    (feedback + feedback:justification || Country) + (1 | problem),
+  family = binomial("logit"), data = gci_H1_alt,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+))
+
+mH1_alt_cgi_gdp <- v2_fit(glmer(
+  correct_phase2 ~ feedback * justification * CGI + log_GDP_pc_z +
+    (feedback + feedback:justification || Country) + (1 | problem),
+  family = binomial("logit"), data = gci_H1_alt_gdp,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+))
+
+mH1_alt_individual <- v2_fit(glmer(
+  correct_phase2 ~ (feedback * justification) +
+    (IH_score + AOT_score + IC_HI + IC_VI + IC_HC + IC_VC) +
+    (feedback * justification || Country) + (1 | problem),
+  family = binomial("logit"), data = h1_alt_scores,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+))
+
+mH1_alt_individual_wc <- v2_fit(glmer(
+  correct_phase2 ~ (feedback * justification) +
+    (IH_score_wc + AOT_score_wc + IC_HI_wc + IC_VI_wc + IC_HC_wc + IC_VC_wc) +
+    (feedback * justification || Country) + (1 | problem),
+  family = binomial("logit"), data = h1_alt_scores,
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+))
+
+mH1_alt_sampletype <- v2_fit(glmer(
+  correct_phase2 ~ (feedback * justification) + Sample +
+    (feedback * justification || Country) + (1 | problem),
+  family = binomial("logit"), data = h1_alt_exploratory,
+  subset = Sample %in% c("Student", "Community"),
+  control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+))
+```
+
+#### Continuous global collectivism
+
+The two models allow the experimental effects to vary with the Global Collectivism Index (GCI). The GDP-adjusted model uses the same log GDP standardisation as the corresponding model above. The prediction curves use the observed GCI range of each fitted sample.
+
+```{r h1-alt-exploratory-gci}
+knitr::kable(
+  bind_rows(
+    mutate(gci_H1_alt, Model = "GCI"),
+    mutate(gci_H1_alt_gdp, Model = "GCI + GDP")
+  ) %>%
+    group_by(Model) %>%
+    summarise(Trials = n(), Participants = n_distinct(participant),
+              Countries = n_distinct(Country), `Minimum GCI` = min(CGI),
+              `Maximum GCI` = max(CGI), .groups = "drop"),
+  digits = 2,
+  caption = "Analysis samples and GCI ranges under the alternative H1 denominator."
+)
+
+model_table_2(mH1_alt_cgi, caption = "Continuous GCI with the alternative H1 denominator.")
+model_table_2(mH1_alt_cgi_gdp, caption = "Continuous GCI and GDP per capita with the alternative H1 denominator.")
+
+h1_alt_gci_predictions <- bind_rows(
+  v2_gci_predictions(mH1_alt_cgi, model.frame(mH1_alt_cgi), "GCI"),
+  v2_gci_predictions_gdp(mH1_alt_cgi_gdp, model.frame(mH1_alt_cgi_gdp), "GCI + GDP")
+)
+saveRDS(h1_alt_gci_predictions,
+        file.path(v2_dir, "derived", "h1-alternative-gci-predictions.rds"))
+```
+
+```{r}
+#| label: fig-h1-alternative-gci
+#| fig-width: 8
+#| fig-height: 5
+#| fig-cap: "Predicted probability of correction among correct deliberative responses. Bands are pointwise 95% Wald intervals with random effects set to zero. The GDP-adjusted predictions hold standardised log GDP per capita at zero."
+ggplot(h1_alt_gci_predictions, aes(CGI, fit, colour = Feedback, fill = Feedback)) +
+  geom_ribbon(aes(ymin = lower, ymax = upper), alpha = .15, colour = NA) +
+  geom_line() +
+  facet_grid(Outcome ~ Justification) +
+  labs(x = "Global Collectivism Index", y = "Predicted proportion via correction") +
+  ml_theme()
+```
+
+#### Individual differences
+
+Both models include IH, AOT, and the four IC subscales. Scores are standardised over the eligible trials under this denominator. The second model centres scores within country and scales the centred scores, following the corresponding model above.
+
+```{r h1-alt-exploratory-individual-differences}
+model_table_2(mH1_alt_individual,
+              caption = "Individual differences with the alternative H1 denominator.")
+model_table_2(mH1_alt_individual_wc,
+              caption = "Within-country centred individual differences with the alternative H1 denominator.")
+```
+
+#### Community and student sample differences
+
+This model uses the repaired sample labels described above and allows the experimental effects to vary between Community and Student samples.
+
+```{r h1-alt-exploratory-sample-type}
+model_table_2(mH1_alt_sampletype,
+              caption = "Community and Student samples with the alternative H1 denominator.")
+```
+
+```{r h1-alt-exploratory-diagnostics}
+knitr::kable(
+  bind_rows(
+    v2_glmer_diagnostics(mH1_alt_cgi, "Continuous GCI"),
+    v2_glmer_diagnostics(mH1_alt_cgi_gdp, "Continuous GCI + GDP"),
+    v2_glmer_diagnostics(mH1_alt_individual, "Individual differences"),
+    v2_glmer_diagnostics(mH1_alt_individual_wc, "Within-country centred scores"),
+    v2_glmer_diagnostics(mH1_alt_sampletype, "Community and Student samples")
+  ),
+  caption = "Diagnostics for exploratory models with the alternative H1 denominator."
+)
+```
 
 \newpage
 
