@@ -2535,6 +2535,121 @@ The site-adjusted summary shows whether the preregistered conclusions persist af
 
 \newpage
 
+### Random Effects for Participant
+
+This robustness check adds a participant random intercept to each confirmatory model to account for repeated CRT trials from the same person. The fixed effects, country random effects, and analysis samples follow the corresponding confirmatory models.
+
+```{r participant-robustness-models, include=FALSE}
+participant_robustness_samples <- function(data) {
+  list(
+    Overall = data,
+    Individualistic = filter(data, culture == "Individualistic"),
+    Collectivistic = filter(data, culture == "Collectivistic")
+  )
+}
+
+h1_participant_models <- lapply(participant_robustness_samples(dat_H1), function(trials) {
+  v2_fit(glmer(
+    correct_phase2 ~ feedback * justification +
+      (feedback * justification || Country) + (1 | participant),
+    family = binomial("logit"), data = trials,
+    control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+  ))
+})
+
+h23_participant_models <- lapply(participant_robustness_samples(dat_Hother), function(trials) {
+  v2_fit(glmer(
+    corrected ~ feedback * justification +
+      (feedback * justification || Country) + (1 | participant),
+    family = binomial("logit"), data = trials,
+    control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))
+  ))
+})
+```
+
+```{r participant-robustness-tables, results='asis'}
+participant_robustness_models <- list(
+  "H1" = h1_participant_models,
+  "H2 and H3" = h23_participant_models
+)
+for (outcome in names(participant_robustness_models)) {
+  cat("\n\n#### ", outcome, " models\n\n", sep = "")
+  fits <- participant_robustness_models[[outcome]]
+  for (sample in names(fits)) {
+    label <- paste0(outcome, ", ", sample, " (participant random intercept)")
+    print(model_table_2(fits[[sample]], caption = paste("Model coefficients for", label)))
+    cat("\n\n")
+    print(model_probability_table(
+      fits[[sample]], caption = paste("Model-estimated proportions and 95% CIs for", label)
+    ))
+    cat("\n\n")
+  }
+}
+```
+
+#### Hypothesis testing summary
+
+The Wald tests use the same one-tailed contrasts as the confirmatory analysis. Support for each b hypothesis requires significance in both cultural groups.
+
+```{r participant-robustness-hypotheses}
+participant_hypothesis_tests <- function(models, term, tail, hypothesis, predictions) {
+  z <- vapply(models, function(model) {
+    fixef(model)[[term]] / sqrt(vcov(model)[term, term])
+  }, numeric(1))
+  p <- pnorm(z, lower.tail = tail == "left")
+  groups <- c("Individualistic", "Collectivistic")
+  supported <- c(p[["Overall"]] < .05, all(p[groups] < .05))
+  tibble(
+    Hypothesis = paste0(hypothesis, c("a", "b")),
+    Prediction = predictions,
+    Supported = case_when(is.na(supported) ~ "Not estimable", supported ~ "Yes", TRUE ~ "No"),
+    `Wald Z` = c(format_z(z[["Overall"]]), format_culture_z(z[groups])),
+    `p-value(s)` = c(format_p(p[["Overall"]]), format_culture_p(p[groups]))
+  )
+}
+
+participant_hypothesis_summary <- bind_rows(
+  participant_hypothesis_tests(
+    h1_participant_models, "(Intercept)", "left", "H1",
+    c("Control correction proportion is below 50% overall",
+      "Control correction proportion is below 50% in both cultural groups")
+  ),
+  participant_hypothesis_tests(
+    h23_participant_models, "feedback", "right", "H2",
+    c("Feedback increases correction overall",
+      "Feedback increases correction in both cultural groups")
+  ),
+  participant_hypothesis_tests(
+    h23_participant_models, "justification", "right", "H3",
+    c("Justification increases correction overall",
+      "Justification increases correction in both cultural groups")
+  )
+)
+knitr::kable(participant_hypothesis_summary, booktabs = TRUE,
+             align = c("l", "l", "c", "l", "l"),
+             caption = "Preregistered hypothesis tests with participant random intercepts.")
+```
+
+```{r participant-robustness-diagnostics}
+participant_diagnostics <- bind_rows(lapply(names(participant_robustness_models), function(outcome) {
+  fits <- participant_robustness_models[[outcome]]
+  bind_rows(lapply(names(fits), function(sample) {
+    fit <- fits[[sample]]
+    messages <- fit@optinfo$conv$lme4$messages
+    tibble(
+      Outcome = outcome, Sample = sample, Trials = nobs(fit),
+      Participants = unname(lme4::ngrps(fit)[["participant"]]),
+      `Singular fit` = ifelse(lme4::isSingular(fit), "Yes", "No"),
+      `Convergence messages` = if (is.null(messages)) "None" else paste(messages, collapse = ", ")
+    )
+  }))
+}))
+knitr::kable(participant_diagnostics, booktabs = TRUE,
+             caption = "Diagnostics for the participant random-intercept models.")
+```
+
+\newpage
+
 ## H1 analyses with alternative denominator
 
 The primary H1 analyses above follow the preregistered analytical plan: the denominator includes trials answered correctly in either phase. The hypothesis wording instead could refer to trials answered correctly in the deliberative phase. These additional analyses use that second denominator, retaining the H1 exclusions for external-resource use, familiarity, and the dot task, as well as excluding missing intuitive responses. The outcome is an initially incorrect response that becomes correct, among trials correct in the deliberative phase: Incorrect → Correct / (Correct → Correct + Incorrect → Correct). Thus, Correct → Incorrect trials contribute to the primary denominator but not to this alternative denominator. 
@@ -2605,7 +2720,7 @@ for (scope in h1_alt_scopes) {
 
 ### Model specifications and inference
 
-All models retain the feedback × justification fixed effects and uncorrelated country-level random intercepts and manipulation slopes from the primary analyses. Separate models are fitted to the overall sample, individualistic countries, and collectivistic countries. The two robustness checks add a CRT-problem random intercept or a participating-site (LabID) random intercept, separately. Each model uses complete cases for its variables; the site-adjusted fits additionally require a nonmissing LabID.
+All models retain the feedback × justification fixed effects and uncorrelated country-level random intercepts and manipulation slopes from the primary analyses. Separate models are fitted to the overall sample, individualistic countries, and collectivistic countries. The three robustness checks add a random intercept for CRT problem, participating site (LabID), or participant in separate models. Each model uses complete cases for its variables; the site-adjusted fits additionally require a nonmissing LabID.
 
 H1a tests whether the control-condition probability is below .50 overall; H1b requires this result in both cultural groups. Each test uses the intercept's Wald z statistic and a left-tailed p-value at α = .05. Model-estimated proportions and 95% CIs are computed from the fixed effects with random effects set to zero, using Wald intervals on the logit scale transformed back to probabilities. 
 
@@ -2624,13 +2739,18 @@ h1_alt_fit <- function(alt_data, specification) {
     site = v2_fit(glmer(
       correct_phase2 ~ feedback * justification + (feedback * justification || Country) + (1 | LabID),
       family = binomial("logit"), data = alt_data,
+      control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5)))),
+    participant = v2_fit(glmer(
+      correct_phase2 ~ feedback * justification + (feedback * justification || Country) + (1 | participant),
+      family = binomial("logit"), data = alt_data,
       control = glmerControl(optimizer = "bobyqa", optCtrl = list(maxfun = 1e5))))
   )
 }
 h1_alt_specifications <- c(
   country = "Country random effects",
   problem = "Robustness check: additional CRT-problem random intercept",
-  site = "Robustness check: additional participating-site random intercept"
+  site = "Robustness check: additional participating-site random intercept",
+  participant = "Robustness check: additional participant random intercept"
 )
 h1_alt_models <- setNames(lapply(names(h1_alt_specifications), function(specification) {
   setNames(lapply(h1_alt_scopes, function(scope) {
@@ -2715,7 +2835,7 @@ h1_alt_control_results %>%
     `Convergence messages` = convergence
   ) %>%
   knitr::kable(booktabs = TRUE,
-               caption = "Diagnostics for the nine alternative-denominator H1 models.")
+               caption = "Diagnostics for the alternative-denominator H1 models.")
 ```
 
 \newpage
