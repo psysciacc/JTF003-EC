@@ -57,3 +57,6 @@ data-preparation/*.csv
 # temporary files used to build analysis report
 analysis-code/*.rds
 analysis-code/*.RDS
+
+# Measurement invariance work (separate paper, not synced)
+/measurement-invariance/
